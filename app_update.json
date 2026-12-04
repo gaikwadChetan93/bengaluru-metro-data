@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "prompt_cooldown_hours": 72,
+  "android": {
+    "enabled": true,
+    "latest_version": "0.1.0",
+    "minimum_supported_version": "0.1.0",
+    "force_update_enabled": false,
+    "store_url": "https://play.google.com/store/apps/details?id=app.metroguide.bengaluru"
+  }
+}

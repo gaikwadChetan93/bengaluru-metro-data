@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "2026.12.01.1",
+  "published": "2026-12-01",
+  "files": {
+    "metro.json": {
+      "sha256": "9ebc8403f1c315e4836917256ed4d1b0f055c5779f4c47df0a51eed3be69836b",
+      "bytes": 134230
+    },
+    "updates.json": {
+      "sha256": "c244fda63e36b98e55460df41c900386082f60818cefaa7d5ccf5e5ce84d5b65",
+      "bytes": 2014
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "2026.12.01.1",
+  "items": [
+    {
+      "id": "pink-open",
+      "kind": "service",
+      "featured": true,
+      "date": "2026-11-14",
+      "title": "Pink Line: Kalena Agrahara to S.G. Palya is open",
+      "title_kn": "ಗುಲಾಬಿ ಮಾರ್ಗ: ಕಾಳೇನ ಅಗ್ರಹಾರದಿಂದ ಎಸ್.ಜಿ. ಪಾಳ್ಯವರೆಗೆ ಸಂಚಾರ ಆರಂಭ",
+      "body": "Six stations opened on 14 Nov 2026, with a change to the Yellow Line at Jayadeva Hospital. The underground section to Nagawara is expected in 2027.",
+      "body_kn": "14 ನವೆಂಬರ್ 2026ರಂದು ಆರು ನಿಲ್ದಾಣಗಳು ತೆರೆದವು; ಜಯದೇವ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹಳದಿ ಮಾರ್ಗಕ್ಕೆ ಬದಲಾಯಿಸಬಹುದು. ನಾಗವಾರದವರೆಗಿನ ಸುರಂಗ ಭಾಗ 2027ರಲ್ಲಿ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ.",
+      "source": "OneIndia (Nov 2026)",
+      "source_id": "pink_timetable_news",
+      "url": "https://www.oneindia.com/bengaluru/namma-metro-pink-line-timetable-check-first-train-last-train-and-weekend-service-timings-8258983.html"
+    },
+    {
+      "id": "fare-revision-on-hold",
+      "kind": "ticket",
+      "date": "2026-02-08",
+      "title": "The February 2026 fare rise is on hold",
+      "title_kn": "ಫೆಬ್ರವರಿ 2026ರ ದರ ಏರಿಕೆ ತಡೆಹಿಡಿಯಲಾಗಿದೆ",
+      "body": "BMRCL put its 5% fare revision on hold; fares stay at ₹10 to ₹90.",
+      "body_kn": "ಬಿಎಂಆರ್‌ಸಿಎಲ್ ಶೇ. 5ರ ದರ ಪರಿಷ್ಕರಣೆಯನ್ನು ತಡೆಹಿಡಿದಿದೆ; ದರಗಳು ₹10ರಿಂದ ₹90 ಆಗಿಯೇ ಇವೆ.",
+      "source": "South First (Feb 2026)",
+      "source_id": "fare_hike_on_hold",
+      "url": "https://thesouthfirst.com/citizens-corner/after-widespread-criticism-bengaluru-metro-puts-proposed-fare-hike-on-hold/"
+    }
+  ]
+}
