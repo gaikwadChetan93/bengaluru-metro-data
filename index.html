@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bengaluru Metro Guide: Namma Metro map, routes, fares and timings</title>
+<meta name="description" content="An independent guide to Namma Metro: plan journeys, see the network map, fares and timings, offline. Coming soon to Android.">
+<link rel="canonical" href="https://bengaluru.metroguide.app/">
+<style>
+  :root {
+    --ink: #0B1020; --ink2: #454E63; --ink3: #5F687C;
+    --bg: #F3F4F9; --surface: #FFFFFF; --hairline: #E3E6EF;
+    --night-top: #0E1330; --night-bottom: #1C1645; --on-night: #FFFFFF; --on-night2: rgba(255,255,255,.74);
+    --purple: #8C2877; --green: #009933; --yellow: #EDBE00; --pink: #E0458C;
+    --link: #00707C; --ok-bg: #E5F5EC; --ok-ink: #155C3D;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #F2F4FA; --ink2: #C6CCDA; --ink3: #9CA5B8;
+      --bg: #0A0E1C; --surface: #131A2E; --hairline: #283149;
+      --night-top: #0B1028; --night-bottom: #1A1440;
+      --link: #5FD3DF; --ok-bg: #143327; --ok-ink: #9BE3BE;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { outline: 3px solid #4C6FFF; outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 56px; }
+  header {
+    background: linear-gradient(160deg, var(--night-top), var(--night-bottom));
+    color: var(--on-night); padding: 40px 0 36px; margin-bottom: 24px;
+  }
+  .lines { display: flex; gap: 6px; margin-bottom: 18px; }
+  .lines span { width: 28px; height: 6px; border-radius: 3px; }
+  h1 { font-size: clamp(28px, 6vw, 36px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -.02em; }
+  header p { margin: 0; color: var(--on-night2); }
+  .card {
+    background: var(--surface); border: 1px solid var(--hairline); border-radius: 18px;
+    padding: 20px 22px; margin: 0 0 16px;
+  }
+  .summary { border-color: transparent; background: var(--ok-bg); color: var(--ok-ink); }
+  .summary h2 { color: inherit; }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  h2 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -.01em; }
+  p { margin: 0 0 10px; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  code { font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+  footer { color: var(--ink3); font-size: 14px; margin-top: 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 4px 0 12px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-top: 1px solid var(--hairline); }
+  th { font-weight: 600; white-space: nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="lines" aria-hidden="true">
+      <span style="background:var(--purple)"></span><span style="background:var(--green)"></span><span style="background:var(--yellow)"></span><span style="background:var(--pink)"></span>
+    </div>
+    <h1>Bengaluru Metro Guide</h1>
+    <p>An independent guide to Namma Metro, in English and Kannada</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card summary" aria-labelledby="soon">
+    <h2 id="soon">Coming soon to Android</h2>
+    <p>Plan a journey between any two stations, see the network map, fares and first and last trains, and get a reminder before tonight's last train. Everything works offline.</p>
+  </section>
+
+  <section class="card" aria-labelledby="more">
+    <h2 id="more">More</h2>
+    <ul>
+      <li><a href="privacy.html">Privacy policy</a>: the app collects no personal data.</li>
+      <li><a href="https://github.com/gaikwadChetan93/bengaluru-metro-data">The open dataset</a> behind the app, with a source for every fact.</li>
+      <li>Questions or a mistake to report: <a href="mailto:care.mobileutility@gmail.com">care.mobileutility@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>Bengaluru Metro Guide is not an official BMRCL app.</footer>
+</main>
+</body>
+</html>
