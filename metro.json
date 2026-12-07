@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2026.12.04.1",
-  "last_verified": "2026-12-04",
-  "built": "2026-12-04",
+  "version": "2026.12.07.1",
+  "last_verified": "2026-12-07",
+  "built": "2026-12-07",
   "gtfs_version": "20260817",
   "disclaimer": "Unofficial. Not affiliated with BMRCL. Verify fares and timings at the station.",
   "disclaimer_kn": "ಅನಧಿಕೃತ. ಬಿಎಂಆರ್‌ಸಿಎಲ್‌ನೊಂದಿಗೆ ಯಾವುದೇ ಸಂಬಂಧವಿಲ್ಲ. ದರ ಮತ್ತು ಸಮಯಗಳನ್ನು ನಿಲ್ದಾಣದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
@@ -20,7 +20,23 @@
    ],
    "website": "https://www.bmrc.co.in/",
    "helpline": "180042512345",
-   "ticketing": {},
+   "ticketing": {
+    "official_app_android": "https://play.google.com/store/apps/details?id=com.aum.nammametro",
+    "official_app_ios": "https://apps.apple.com/in/app/namma-metro-bmrcl-official-app/id6740857835",
+    "whatsapp": "https://wa.me/918105556677",
+    "whatsapp_number": "81055 56677",
+    "whatsapp_source": "dh_ticket_apps",
+    "ondc_apps": [
+     "Paytm",
+     "Namma Yatri",
+     "Rapido",
+     "redBus",
+     "Tummoc"
+    ],
+    "ondc_sources": [
+     "dh_ticket_apps"
+    ]
+   },
    "fare_rule": {
     "type": "station_count",
     "slabs_stations": [
@@ -66,19 +82,19 @@
     "source": "bmrcl_fare_rule",
     "verified": true,
     "note": "Fares go by the number of stations you travel: ₹10 for one or two, up to ₹90 for 26 or more.",
-    "note_kn": "ಪ್ರಯಾಣಿಸುವ ನಿಲ್ದಾಣಗಳ ಸಂಖ್ಯೆಗೆ ಅನುಗುಣವಾಗಿ ದರ: ಒಂದು ಅಥವಾ ಎರಡು ನಿಲ್ದಾಣಗಳಿಗೆ ₹10, 26 ಅಥವಾ ಹೆಚ್ಚಿನವಕ್ಕೆ ₹90."
+    "note_kn": "ಪ್ರಯಾಣಿಸುವ ನಿಲ್ದಾಣಗಳ ಸಂಖ್ಯೆಗೆ ಅನುಗುಣವಾಗಿ ದರ ನಿಗದಿಯಾಗುತ್ತದೆ: ಒಂದು ಅಥವಾ ಎರಡು ನಿಲ್ದಾಣಗಳಿಗೆ ₹10, 26 ಅಥವಾ ಹೆಚ್ಚಿನ ನಿಲ್ದಾಣಗಳಿಗೆ ₹90."
    },
    "discounts": [
     {
      "name": "Smart card or NCMC card, rush hours",
-     "name_kn": "ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಅಥವಾ ಎನ್‌ಸಿಎಂಸಿ ಕಾರ್ಡ್, ದಟ್ಟಣೆಯ ಸಮಯ",
+     "name_kn": "ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಅಥವಾ ಎನ್‌ಸಿಎಂಸಿ ಕಾರ್ಡ್: ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ",
      "percent": 5,
      "source": "bmrcl_fare_rule",
      "verified": true
     },
     {
      "name": "Smart card or NCMC card, other hours, Sundays and national holidays",
-     "name_kn": "ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಅಥವಾ ಎನ್‌ಸಿಎಂಸಿ ಕಾರ್ಡ್, ಇತರ ಸಮಯ, ಭಾನುವಾರ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ರಜಾದಿನಗಳು",
+     "name_kn": "ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಅಥವಾ ಎನ್‌ಸಿಎಂಸಿ ಕಾರ್ಡ್: ಇತರ ಸಮಯಗಳಲ್ಲಿ, ಭಾನುವಾರ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ರಜಾದಿನಗಳಲ್ಲಿ",
      "percent": 10,
      "source": "bmrcl_fare_rule",
      "verified": true
@@ -280,7 +296,7 @@
     "headway_source": "bmrcl_gtfs",
     "headway_verified": false,
     "note": "First trains 04:15 on Mondays, 05:00 Tuesday to Saturday and 07:00 on Sundays. Rush-hour frequencies are averages from BMRCL's timetables; extra trains run in the middle of the line.",
-    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:15ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರ 05:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ. ದಟ್ಟಣೆಯ ಸಮಯದ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳಿಂದ ತೆಗೆದ ಸರಾಸರಿ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಓಡುತ್ತವೆ.",
+    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:15ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ 05:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ ಹೊರಡುತ್ತದೆ. ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ ರೈಲುಗಳ ನಡುವಿನ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳ ಆಧಾರದ ಸರಾಸರಿ ಮೌಲ್ಯಗಳಾಗಿವೆ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಸಂಚರಿಸುತ್ತವೆ.",
     "end_to_end_min": 80
    }
   },
@@ -457,7 +473,7 @@
     "headway_source": "bmrcl_gtfs",
     "headway_verified": false,
     "note": "First trains 04:15 on Mondays, 05:00 Tuesday to Saturday and 07:00 on Sundays. Rush-hour frequencies are averages from BMRCL's timetables; extra trains run in the middle of the line.",
-    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:15ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರ 05:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ. ದಟ್ಟಣೆಯ ಸಮಯದ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳಿಂದ ತೆಗೆದ ಸರಾಸರಿ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಓಡುತ್ತವೆ.",
+    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:15ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ 05:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ ಹೊರಡುತ್ತದೆ. ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ ರೈಲುಗಳ ನಡುವಿನ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳ ಆಧಾರದ ಸರಾಸರಿ ಮೌಲ್ಯಗಳಾಗಿವೆ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಸಂಚರಿಸುತ್ತವೆ.",
     "end_to_end_min": 60
    }
   },
@@ -570,7 +586,7 @@
     "headway_source": "bmrcl_gtfs",
     "headway_verified": false,
     "note": "First trains 05:05 on Mondays, 06:00 Tuesday to Saturday and 07:00 on Sundays. Rush-hour frequencies are averages from BMRCL's timetables; extra trains run in the middle of the line.",
-    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 05:05ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರ 06:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ. ದಟ್ಟಣೆಯ ಸಮಯದ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳಿಂದ ತೆಗೆದ ಸರಾಸರಿ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಓಡುತ್ತವೆ.",
+    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 05:05ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ 06:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ ಹೊರಡುತ್ತದೆ. ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ ರೈಲುಗಳ ನಡುವಿನ ಅಂತರಗಳು ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳ ಆಧಾರದ ಸರಾಸರಿ ಮೌಲ್ಯಗಳಾಗಿವೆ; ಮಾರ್ಗದ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ರೈಲುಗಳು ಸಂಚರಿಸುತ್ತವೆ.",
     "end_to_end_min": 32
    }
   },
@@ -623,7 +639,7 @@
     "headway_source": "pink_timetable_news",
     "headway_verified": true,
     "note": "First trains 04:55 on Mondays, 06:00 Tuesday to Saturday and 07:00 on Sundays. Every 8 minutes at weekday rush hours, otherwise every 10.",
-    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:55ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರ 06:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ. ವಾರದ ದಿನಗಳ ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ ಪ್ರತಿ 8 ನಿಮಿಷಕ್ಕೆ, ಉಳಿದಂತೆ ಪ್ರತಿ 10 ನಿಮಿಷಕ್ಕೆ.",
+    "note_kn": "ಮೊದಲ ರೈಲು ಸೋಮವಾರ 04:55ಕ್ಕೆ, ಮಂಗಳವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ 06:00ಕ್ಕೆ ಮತ್ತು ಭಾನುವಾರ 07:00ಕ್ಕೆ ಹೊರಡುತ್ತದೆ. ವಾರದ ದಿನಗಳ ದಟ್ಟಣೆಯ ಸಮಯದಲ್ಲಿ ಪ್ರತಿ 8 ನಿಮಿಷಕ್ಕೊಮ್ಮೆ, ಉಳಿದ ಸಮಯದಲ್ಲಿ ಪ್ರತಿ 10 ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ರೈಲುಗಳು ಸಂಚರಿಸುತ್ತವೆ.",
     "headway_peak_min": [
      8,
      8
@@ -689,7 +705,7 @@
   {
    "id": "silk_institute",
    "name_en": "Silk Institute",
-   "name_kn": "ರೇಷ್ಮೆ ಸಂಸ್ಥೆ",
+   "name_kn": "ಸಿಲ್ಕ್ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -727,7 +743,7 @@
   {
    "id": "madavara",
    "name_en": "Madavara",
-   "name_kn": "ಮದವರ",
+   "name_kn": "ಮಾದಾವರ",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -829,7 +845,7 @@
   {
    "id": "btm_layout",
    "name_en": "BTM Layout",
-   "name_kn": "ಬಿಟಿಎಂ ಬಡಾವಣೆ",
+   "name_kn": "ಬಿಟಿಎಂ ಲೇಔಟ್",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -848,7 +864,7 @@
   {
    "id": "baiyappanahalli",
    "name_en": "Baiyappanahalli",
-   "name_kn": "ಬೈಯ್ಯಪ್ಪನಹಳ್ಳಿ",
+   "name_kn": "ಬೈಯಪ್ಪನಹಳ್ಳಿ",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -1698,7 +1714,7 @@
   {
    "id": "national_college",
    "name_en": "National College",
-   "name_kn": "ನ್ಯಾಶನಲ್ ಕಾಲೇಜು",
+   "name_kn": "ನ್ಯಾಷನಲ್ ಕಾಲೇಜು",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -1935,7 +1951,7 @@
   {
    "id": "south_end_circle",
    "name_en": "South End Circle",
-   "name_kn": "ತಿ.ನಂ.ಶ್ರೀ ವೃತ್ತ",
+   "name_kn": "ಸೌತ್ ಎಂಡ್ ವೃತ್ತ",
    "name_kn_verified": false,
    "aliases": [
     "South End"
@@ -1997,7 +2013,7 @@
   {
    "id": "sandal_soap_factory",
    "name_en": "Sandal Soap Factory",
-   "name_kn": "ಸಾಂಡಲ್ ಸೋಪ್ ಕಾರ್ಖಾನೆ",
+   "name_kn": "ಸ್ಯಾಂಡಲ್ ಸೋಪ್ ಫ್ಯಾಕ್ಟರಿ",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -2116,7 +2132,7 @@
   {
    "id": "nallurahalli",
    "name_en": "Nallurahalli",
-   "name_kn": "ನಲ್ಲೂರಹಳ್ಳಿ",
+   "name_kn": "ನಲ್ಲೂರುಹಳ್ಳಿ",
    "name_kn_verified": false,
    "aliases": [],
    "lines": [
@@ -2412,6 +2428,12 @@
  },
  "places": [],
  "sources": {
+  "dh_ticket_apps": {
+   "title": "Deccan Herald: Namma Metro tickets on the Namma Metro app, the WhatsApp chatbot (8105556677), Paytm and nine more apps through ONDC",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/now-namma-metro-tickets-available-on-nine-mobile-apps-3621119",
+   "kind": "secondary",
+   "read_on": "2026-12-05"
+  },
   "bmrcl_gtfs": {
    "title": "Unofficial BMRCL GTFS feed (stations, timetables, fares), from BMRCL timetables and © OpenStreetMap contributors, ODbL",
    "url": "https://github.com/Vonter/bmrcl-gtfs",
