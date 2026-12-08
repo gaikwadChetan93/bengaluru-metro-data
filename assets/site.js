@@ -72,18 +72,38 @@
     warn: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>'
   };
 
-  /* ---------- analytics: consent, loaders and event tracking ----------
+  /* ---------- analytics: multi-network config, consent, provider abstraction & event tracking ----------
      Nothing is requested from Google or Microsoft until the visitor opts in (Consent Mode v2,
-     basic implementation). Two choices: "analytics" (GA4 through Google Tag Manager) and
-     "replay" (Microsoft Clarity). The IDs come from <meta name="pmg-gtm"> and
-     <meta name="pmg-clarity">, written by build_site.py from analytics/config.json; without
-     them there's no banner and nothing leaves the page. Events go through track() only, and
-     only names and parameters in analytics/taxonomy.json (check_site.py enforces it).
-     ?pmg_debug=1 logs every event to the console (and keeps logging; ?pmg_debug=0 stops). */
+     basic implementation). Network identity comes from <meta name="pmg-net">; IDs come from
+     <meta name="pmg-gtm"> and <meta name="pmg-clarity">; page context comes from <meta name="pmg-ctx">.
+     Events go through track() / window.PMGAnalytics.track() only, and only names and parameters in
+     analytics/taxonomy.json are allowed. ?pmg_debug=1 logs every event to the console. */
   var A = (function () {
-    var GTM = meta("pmg-gtm"), CLR = meta("pmg-clarity"), CTX = {}, ADS = {};
+    var GTM = meta("pmg-gtm"), CLR = meta("pmg-clarity"), CTX = {}, ADS = {}, NETCFG = {};
     try { CTX = JSON.parse(meta("pmg-ctx") || "{}"); } catch (e) { /* bad meta */ }
     try { ADS = JSON.parse(meta("pmg-ads") || "{}"); } catch (e) { /* bad meta */ }
+    try { NETCFG = JSON.parse(meta("pmg-net") || "{}"); } catch (e) { /* bad meta */ }
+    var host = location.hostname || "";
+    var NET_ID = NETCFG.id || (host.indexOf("bengaluru") > -1 ? "bengaluru" : host.indexOf("pune") > -1 ? "pune" : "metroguide");
+    var NET_NAME = NETCFG.name || (NET_ID === "bengaluru" ? "Bengaluru Metro" : NET_ID === "pune" ? "Pune Metro" : "Metro Guide");
+    var SITE_NAME = NETCFG.site || (NET_NAME + " Guide");
+    var brandEl = d.querySelector(".brand span");
+    var LOCAL_SITE = (MR && brandEl && brandEl.textContent) ? brandEl.textContent.trim() : SITE_NAME;
+    var PLATFORM = NETCFG.platform || "web";
+    var PROD_HOST = NETCFG.prod || "";
+    var ENV = NETCFG.env || (PROD_HOST && (host === PROD_HOST || host === "www." + PROD_HOST) ? "production" :
+      (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(host) || location.protocol === "file:" ? "development" : "staging"));
+    var OFFICIAL_DOMAINS = Array.isArray(NETCFG.official) ? NETCFG.official : [];
+    var providers = [];
+    function registerProvider(name, fn) {
+      if (typeof name === "string" && typeof fn === "function") providers.push({ name: name, fn: fn });
+    }
+    function dispatchProviders(name, params, ctx, gaAllowed) {
+      if (!gaAllowed) return;
+      for (var i = 0; i < providers.length; i++) {
+        try { providers[i].fn({ event: name, params: params, context: ctx }); } catch (e) { if (DEBUG) console.warn("[pmg] provider error:", providers[i].name, e); }
+      }
+    }
     // Live ads, on the production host only (a live build previewed elsewhere shows placeholders instead).
     var ADL = ADS.m === "live" && !!ADS.c && location.hostname === ADS.h;
     var store = function (s, k, v) {
@@ -120,6 +140,17 @@
       land = { q: keep.join("&"), r: ref, s: 0 };
       store("sessionStorage", "pmg-land", JSON.stringify(land));
     }
+    function baseContext() {
+      return {
+        network_id: NET_ID,
+        network_name: NET_NAME,
+        platform: PLATFORM,
+        environment: ENV,
+        content_group: CTX.g || "other",
+        content_id: CTX.id || undefined,
+        page_language: LG
+      };
+    }
     function pageCtx() {
       var loc = location.href, ref = d.referrer;
       if (!land.s) {
@@ -127,7 +158,10 @@
         ref = land.r || ref;
         land.s = 1; store("sessionStorage", "pmg-land", JSON.stringify(land));
       }
-      return { content_group: CTX.g || "other", content_id: CTX.id || undefined, page_language: LG, page_location: loc, page_referrer: ref || undefined };
+      var ctx = baseContext();
+      ctx.page_location = loc;
+      ctx.page_referrer = ref || undefined;
+      return ctx;
     }
 
     function loadGTM() {
@@ -141,7 +175,7 @@
       /* The Google tag ignores settings passed to it from Tag Manager (seen Nov 2026), but it honours
          gtag("set"). So the page sets page_location / page_referrer here (campaign carry-over), turns
          off the automatic page_view, and sends its own page_view through the GTM event tag, which
-         adds content_group, content_id and page_language. One page_view per page load. */
+         adds network_id, network_name, platform, environment, content_group, content_id and page_language. */
       var pc = pageCtx(), st = { send_page_view: false, page_location: pc.page_location };
       if (pc.page_referrer) st.page_referrer = pc.page_referrer;
       gtag("set", st);
@@ -149,7 +183,8 @@
       dl().push({ "gtm.start": Date.now(), event: "gtm.js" });
       dl().push({ pmg_p: null });
       dl().push({ event: "pmg_event", pmg_name: "page_view", pmg_p: {} });
-      LOG.push({ event: "page_view", params: {}, ga: true, clarity: false });
+      LOG.push({ event: "page_view", params: {}, context: baseContext(), ga: true, clarity: false });
+      dispatchProviders("page_view", {}, baseContext(), true);
       var s = d.createElement("script");
       s.async = true; s.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(GTM);
       s.onerror = function () { if (DEBUG) console.info("[pmg] GTM didn't load (blocked or offline). The site works the same."); };
@@ -164,6 +199,8 @@
         y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
       })(window, d, "clarity", "script", CLR);
       window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      window.clarity("set", "network_id", NET_ID);
+      window.clarity("set", "environment", ENV);
       window.clarity("set", "content_group", CTX.g || "other");
       window.clarity("set", "page_language", LG);
     }
@@ -193,33 +230,49 @@
       if (reload) { location.reload(); return; }
       if (C.a) loadGTM();
       if (C.r) loadClarity();
-      subs.splice(0).forEach(function (fn) { fn(C); });
+      subs.splice(0).forEach(function (fn) { try { fn(C); } catch (e) { /* */ } });
     }
 
     /* ---- the banner and the settings panel (non-modal; equal weight for yes and no) ---- */
-    var T = MR ? {
-      title: "पुणे मेट्रो मार्गदर्शक अधिक चांगले करण्यास मदत करा",
-      a_intro: "तुमची परवानगी असल्यास आम्ही Google Analytics ने भेटी मोजतो आणि कोणती पाने आणि सुविधा वापरल्या जातात ते पाहतो.",
-      r_intro: "Microsoft Clarity ने पाने कशी वापरली जातात (क्लिक आणि स्क्रोल) ते पाहतो; तुम्ही टाइप केलेले लपवले जाते.",
-      tail: ADL ? "या साइटवरील जाहिराती Google कडून येतात आणि तुम्ही परवानगी दिल्याशिवाय वैयक्तिकृत नसतात. खाते लागत नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला."
-        : "जाहिराती नाहीत, खाते नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला.",
-      more: "गोपनीयता धोरण", all: "सर्व स्वीकारा", none: "नाकारा", choose: "निवडा", save: "निवड जतन करा",
-      a_name: "आकडेवारी (Google Analytics)", a_desc: "भेटी आणि वापरलेली पाने व सुविधा मोजते. _ga कुकीज, 13 महिन्यांपर्यंत.",
-      r_name: "सत्र रेकॉर्डिंग आणि हीटमॅप (Microsoft Clarity)", r_desc: "क्लिक, स्क्रोल आणि पानाची मांडणी नोंदवते. टाइप केलेला मजकूर लपवला जातो. _clck/_clsk कुकीज, 1 वर्षापर्यंत.",
-      p_name: "वैयक्तिकृत जाहिराती (Google AdSense)", p_desc: "इतर साइटवरील तुमच्या आधीच्या वापरावरून Google ला जाहिराती निवडू देते. याशिवाय जाहिराती या पानाच्या विषयानुसार असतात; पुनरावृत्ती मर्यादित करण्यासाठी आणि फसवणूक रोखण्यासाठी Google तरीही कुकीज वापरते.",
-      saved: "तुमची निवड जतन झाली."
-    } : {
-      title: "Help improve Pune Metro Guide",
-      a_intro: "With your OK, we use Google Analytics to count visits and see which pages and features people use.",
-      r_intro: "Microsoft Clarity shows us how pages are used (clicks and scrolling), with anything you type hidden.",
-      tail: ADL ? "Ads on this site come from Google and aren't personalised unless you allow it. No account needed. Change your mind any time under Privacy settings at the bottom of every page."
-        : "No ads, no account. Change your mind any time under Privacy settings at the bottom of every page.",
-      more: "Privacy policy", all: "Allow all", none: "Reject all", choose: "Choose", save: "Save choices",
-      a_name: "Analytics (Google Analytics)", a_desc: "Counts visits and which pages and features are used. _ga cookies, up to 13 months.",
-      r_name: "Session replay and heatmaps (Microsoft Clarity)", r_desc: "Records clicks, scrolling and page layout so we can fix what's confusing. Typed text is hidden. _clck/_clsk cookies, up to a year.",
-      p_name: "Personalised ads (Google AdSense)", p_desc: "Lets Google choose ads using your past activity on other sites. Without it, ads follow this page's topic; Google still uses cookies to limit repeats and stop fraud.",
-      saved: "Your choice is saved."
+    var BANNER_I18N = {
+      mr: {
+        title: LOCAL_SITE + " अधिक चांगले करण्यास मदत करा",
+        a_intro: "तुमची परवानगी असल्यास आम्ही Google Analytics ने भेटी मोजतो आणि कोणती पाने आणि सुविधा वापरल्या जातात ते पाहतो.",
+        r_intro: "Microsoft Clarity ने पाने कशी वापरली जातात (क्लिक आणि स्क्रोल) ते पाहतो; तुम्ही टाइप केलेले लपवले जाते.",
+        tail: ADL ? "या साइटवरील जाहिराती Google कडून येतात आणि तुम्ही परवानगी दिल्याशिवाय वैयक्तिकृत नसतात. खाते लागत नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला."
+          : "जाहिराती नाहीत, खाते नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला.",
+        more: "गोपनीयता धोरण", all: "सर्व स्वीकारा", none: "नाकारा", choose: "निवडा", save: "निवड जतन करा",
+        a_name: "आकडेवारी (Google Analytics)", a_desc: "भेटी आणि वापरलेली पाने व सुविधा मोजते. _ga कुकीज, 13 महिन्यांपर्यंत.",
+        r_name: "सत्र रेकॉर्डिंग आणि हीटमॅप (Microsoft Clarity)", r_desc: "क्लिक, स्क्रोल आणि पानाची मांडणी नोंदवते. टाइप केलेला मजकूर लपवला जातो. _clck/_clsk कुकीज, 1 वर्षापर्यंत.",
+        p_name: "वैयक्तिकृत जाहिराती (Google AdSense)", p_desc: "इतर साइटवरील तुमच्या आधीच्या वापरावरून Google ला जाहिराती निवडू देते. याशिवाय जाहिराती या पानाच्या विषयानुसार असतात; पुनरावृत्ती मर्यादित करण्यासाठी आणि फसवणूक रोखण्यासाठी Google तरीही कुकीज वापरते.",
+        saved: "तुमची निवड जतन झाली."
+      },
+      kn: {
+        title: LOCAL_SITE + " ಅನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡಿ",
+        a_intro: "ನಿಮ್ಮ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ, ಭೇಟಿಗಳನ್ನು ಎಣಿಸಲು ಮತ್ತು ಯಾವ ಪುಟಗಳು ಹಾಗೂ ಸೌಲಭ್ಯಗಳನ್ನು ಬಳಸಲಾಗುತ್ತಿದೆ ಎಂಬುದನ್ನು ತಿಳಿಯಲು ನಾವು Google Analytics ಅನ್ನು ಬಳಸುತ್ತೇವೆ.",
+        r_intro: "ಪುಟಗಳನ್ನು ಹೇಗೆ ಬಳಸಲಾಗುತ್ತಿದೆ (ಕ್ಲಿಕ್‌ಗಳು ಮತ್ತು ಸ್ಕ್ರೋಲಿಂಗ್) ಎಂಬುದನ್ನು Microsoft Clarity ತೋರಿಸುತ್ತದೆ; ನೀವು ಟೈಪ್ ಮಾಡುವುದು ಮರೆಮಾಡಲ್ಪಡುತ್ತದೆ.",
+        tail: ADL ? "ಈ ಸೈಟ್‌ನಲ್ಲಿನ ಜಾಹೀರಾತುಗಳು Google ನಿಂದ ಬರುತ್ತವೆ ಮತ್ತು ನೀವು ಅನುಮತಿಸದ ಹೊರತು ವೈಯಕ್ತೀಕರಿಸಲಾಗುವುದಿಲ್ಲ. ಖಾತೆ ಬೇಡ. ಪ್ರತಿ ಪುಟದ ಕೆಳಭಾಗದಲ್ಲಿರುವ 'ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು' ಮೂಲಕ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಿ."
+          : "ಜಾಹೀರಾತುಗಳಿಲ್ಲ, ಖಾತೆ ಬೇಡ. ಪ್ರತಿ ಪುಟದ ಕೆಳಭಾಗದಲ್ಲಿರುವ 'ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು' ಮೂಲಕ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಿ.",
+        more: "ಗೌಪ್ಯತಾ ನೀತಿ", all: "ಎಲ್ಲಾ ಅನುಮತಿಸಿ", none: "ಎಲ್ಲಾ ನಿರಾಕರಿಸಿ", choose: "ಆಯ್ಕೆಮಾಡಿ", save: "ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ",
+        a_name: "ಅನಾಲಿಟಿಕ್ಸ್ (Google Analytics)", a_desc: "ಭೇಟಿಗಳನ್ನು ಮತ್ತು ಬಳಸಿದ ಪುಟಗಳು ಹಾಗೂ ಸೌಲಭ್ಯಗಳನ್ನು ಎಣಿಸುತ್ತದೆ. _ga ಕುಕೀಗಳು, 13 ತಿಂಗಳುಗಳವರೆಗೆ.",
+        r_name: "ಸೆಷನ್ ರಿಪ್ಲೇ ಮತ್ತು ಹೀಟ್‌ಮ್ಯಾಪ್‌ಗಳು (Microsoft Clarity)", r_desc: "ಕ್ಲಿಕ್‌ಗಳು, ಸ್ಕ್ರೋಲಿಂಗ್ ಮತ್ತು ಪುಟದ ವಿನ್ಯಾಸವನ್ನು ದಾಖಲಿಸುತ್ತದೆ. ಟೈಪ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಮರೆಮಾಡಲಾಗುತ್ತದೆ. _clck/_clsk ಕುಕೀಗಳು, 1 ವರ್ಷದವರೆಗೆ.",
+        p_name: "ವೈಯಕ್ತೀಕರಿಸಿದ ಜಾಹೀರಾತುಗಳು (Google AdSense)", p_desc: "ಇತರ ಸೈಟ್‌ಗಳಲ್ಲಿನ ನಿಮ್ಮ ಹಿಂದಿನ ಚಟುವಟಿಕೆಯನ್ನು ಬಳಸಿಕೊಂಡು Google ಜಾಹೀರಾತುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲು ಅನುಮತಿಸುತ್ತದೆ.",
+        saved: "ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+      },
+      en: {
+        title: "Help improve " + SITE_NAME,
+        a_intro: "With your OK, we use Google Analytics to count visits and see which pages and features people use.",
+        r_intro: "Microsoft Clarity shows us how pages are used (clicks and scrolling), with anything you type hidden.",
+        tail: ADL ? "Ads on this site come from Google and aren't personalised unless you allow it. No account needed. Change your mind any time under Privacy settings at the bottom of every page."
+          : "No ads, no account. Change your mind any time under Privacy settings at the bottom of every page.",
+        more: "Privacy policy", all: "Allow all", none: "Reject all", choose: "Choose", save: "Save choices",
+        a_name: "Analytics (Google Analytics)", a_desc: "Counts visits and which pages and features are used. _ga cookies, up to 13 months.",
+        r_name: "Session replay and heatmaps (Microsoft Clarity)", r_desc: "Records clicks, scrolling and page layout so we can fix what's confusing. Typed text is hidden. _clck/_clsk cookies, up to a year.",
+        p_name: "Personalised ads (Google AdSense)", p_desc: "Lets Google choose ads using your past activity on other sites. Without it, ads follow this page's topic; Google still uses cookies to limit repeats and stop fraud.",
+        saved: "Your choice is saved."
+      }
     };
+    var T = BANNER_I18N[LG] || BANNER_I18N.en;
     var box = null;
     function panel(focus) {
       if (!OFFER) return;
@@ -254,8 +307,8 @@
       else panel(false);
     }
 
-    /* ---- track(): the only way events leave the page ---- */
-    var EMAIL = /[^\s@]+@[^\s@]+\.[^\s@]+/, PHONE = /\+?\d[\d\s().-]{7,}\d/;
+    /* ---- provider abstraction & track(): the only way events leave the page ---- */
+    var EMAIL = /[^\s@]+@[^\s@]+\.[^\s@]+/, PHONE = /\+?\d[\d\s().-]{7,}\d/, AADHAAR = /\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b/;
     function clean(p) {
       var o = {};
       Object.keys(p || {}).forEach(function (k) {
@@ -263,33 +316,72 @@
         if (v === undefined || v === null || v === "" || !/^[a-z][a-z0-9_]{0,39}$/.test(k)) return;
         if (typeof v === "boolean") v = v ? "true" : "false";
         else if (typeof v === "number") { if (!isFinite(v)) return; }
-        else { v = String(v).replace(/\s+/g, " ").trim().slice(0, 100); if (EMAIL.test(v) || PHONE.test(v)) v = "(redacted)"; }
+        else { v = String(v).replace(/\s+/g, " ").trim().slice(0, 100); if (EMAIL.test(v) || PHONE.test(v) || AADHAAR.test(v)) v = "(redacted)"; }
         o[k] = v;
       });
       return o;
     }
     var recent = {}, count = 0, once = {};
     function track(name, p) {
-      var params = clean(p), sig = name + JSON.stringify(params), now = Date.now();
+      if (typeof name !== "string" || !/^[a-z][a-z0-9_]{0,39}$/.test(name)) return;
+      var params = clean(p), sig = name + JSON.stringify(params), now = Date.now(), ctx = baseContext();
       if (recent[sig] && now - recent[sig] < 700) return; // the same event twice in a row is a double fire
       recent[sig] = now;
       var ga = !!(C && C.a && window.__pmgGtm), cl = !!(C && C.r && window.__pmgClr);
-      LOG.push({ event: name, params: params, ga: ga, clarity: cl });
-      if (DEBUG) console.info("[pmg] " + name, params, ga ? "→ GA4" : "(not sent to GA4: no consent or not configured)");
+      LOG.push({ event: name, params: params, context: ctx, ga: ga, clarity: cl });
+      if (DEBUG) console.info("[pmg] " + name, params, ctx, ga ? "→ GA4" : "(not sent to GA4: no consent or not configured)");
       if (++count > 300) return; // hard cap per page view
       if (ga) {
-        dl().push({ pmg_p: null }); // reset, so parameters of the previous event can't carry over
-        dl().push({ event: "pmg_event", pmg_name: name, pmg_p: params });
+        try {
+          dl().push({ pmg_p: null }); // reset, so parameters of the previous event can't carry over
+          dl().push({ event: "pmg_event", pmg_name: name, pmg_p: params });
+        } catch (e) { /* */ }
       }
-      if (cl) window.clarity("event", name);
+      if (cl) {
+        try { window.clarity("event", name); } catch (e) { /* */ }
+      }
+      dispatchProviders(name, params, ctx, ga);
     }
     track.once = function (key, name, p) { if (once[key]) return; once[key] = 1; track(name, p); };
-    return {
-      track: track, ctx: CTX, on: !!OFFER, ads: ADS, adsLive: ADL,
+    var api = {
+      track: track,
+      trackOnce: track.once,
+      ctx: CTX,
+      on: !!OFFER,
+      ads: ADS,
+      adsLive: ADL,
+      config: function () {
+        return {
+          network_id: NET_ID,
+          network_name: NET_NAME,
+          site_name: SITE_NAME,
+          platform: PLATFORM,
+          environment: ENV,
+          gtm_id: GTM,
+          clarity_id: CLR,
+          official_domains: OFFICIAL_DOMAINS.slice()
+        };
+      },
+      context: baseContext,
       consent: function () { return C; },
+      openSettings: function () { panel(true); },
+      registerProvider: registerProvider,
+      isOfficialHost: function (h) {
+        if (!h) return false;
+        var lh = String(h).toLowerCase();
+        if (OFFICIAL_DOMAINS.length) {
+          return OFFICIAL_DOMAINS.some(function (dom) {
+            var ld = String(dom).toLowerCase().split("/")[0];
+            return lh === ld || (lh.length > ld.length + 1 && lh.slice(-(ld.length + 1)) === "." + ld);
+          });
+        }
+        return /punemetrorail|punerimetro|mahametro/.test(lh);
+      },
       /* fn(choice) once the banner has been answered: now, if it already has been. */
       answered: function (fn) { if (C) fn(C); else subs.push(fn); }
     };
+    window.PMGAnalytics = api;
+    return api;
   })();
   var track = A.track, PG = A.ctx.g || "other";
 
@@ -468,7 +560,7 @@
     var fill = function (el) {
       var box = $(".ad-box", el), w = box.offsetWidth, h = box.offsetHeight;
       if (!w || !h) { report(el, "too_narrow"); collapse(el); return; } // the column is narrower than the smallest unit
-      if (mode === "placeholder") { box.innerHTML = "<span>" + (MR ? "जाहिरात पूर्वदृश्य" : "Ad preview") + " · " + w + "×" + h + "</span>"; return; }
+      if (mode === "placeholder") { var adLbl = ({ mr: "जाहिरात पूर्वदृश्य", kn: "ಜಾಹೀರಾತು ಪೂರ್ವವೀಕ್ಷಣೆ" })[LG] || "Ad preview"; box.innerHTML = "<span>" + adLbl + " · " + w + "×" + h + "</span>"; return; }
       var ins = d.createElement("ins");
       ins.className = "adsbygoogle";
       ins.style.cssText = "display:inline-block;width:" + w + "px;height:" + h + "px";
@@ -514,7 +606,7 @@
       el.closest(".toc") ? "guide_toc" : el.closest(".map-panel") ? "map_panel" : el.closest(".result") ? "planner_result" : "content";
   };
 
-  /* Clicks: declared events first (data-track="name" data-track-<param>="value"), then
+  /* Clicks: declared events first (data-track="<event>" data-track-<param>="value"), then
      links by kind. One click sends at most one event. */
   d.addEventListener("click", function (e) {
     if (e.pmgDone) return; // a component already tracked this click (map station, planner chip)
@@ -543,7 +635,7 @@
       PROMO.clicked();
       return track("app_download_click", { promotion_placement: slot, promotion_variant: PROMO.v, app_platform: u.host === "apps.apple.com" ? "ios" : "android", link_domain: u.host });
     }
-    var kind = /(^|\.)google\.[a-z.]+$/.test(u.host) && u.pathname.indexOf("/maps") === 0 ? "maps" : /punemetrorail|punerimetro|mahametro/.test(u.host) ? "official" : "other";
+    var kind = /(^|\.)google\.[a-z.]+$/.test(u.host) && u.pathname.indexOf("/maps") === 0 ? "maps" : A.isOfficialHost(u.host) ? "official" : "other";
     track("outbound_link_click", { link_url: u.origin + u.pathname, link_domain: u.host, link_type: kind, nav_area: area(a) });
   });
   /* Scroll depth: 25/50/75/90 once each, on real scrolling only. */
@@ -575,14 +667,22 @@
   }
   var sheet = $("#menu"), mb = $(".menu-btn");
   if (sheet && mb) {
-    var setMenu = function (open) {
+    var setMenu = function (open, why) {
+      var wasOpen = sheet.classList.contains("open");
       sheet.classList.toggle("open", open); d.body.classList.toggle("locked", open);
       mb.setAttribute("aria-expanded", open ? "true" : "false"); sheet.setAttribute("aria-hidden", open ? "false" : "true");
-      if (open) { var a = $("a", sheet); a && a.focus(); } else mb.focus();
+      if (open) {
+        if (!wasOpen) track("mobile_menu_open", {});
+        var a = $("a", sheet); a && a.focus();
+      } else {
+        if (wasOpen) track("mobile_menu_close", { action: why || "button" });
+        mb.focus();
+      }
     };
     mb.addEventListener("click", function () { setMenu(true); });
-    $$("[data-close]", sheet).forEach(function (b) { b.addEventListener("click", function () { setMenu(false); }); });
-    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && sheet.classList.contains("open")) setMenu(false); });
+    $$("[data-close]", sheet).forEach(function (b) { b.addEventListener("click", function () { setMenu(false, "button"); }); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && sheet.classList.contains("open")) setMenu(false, "escape"); });
+    sheet.addEventListener("click", function (e) { if (e.target.closest("a[href]") && sheet.classList.contains("open")) setMenu(false, "link"); });
   }
   $$(".theme-btn").forEach(function (b) {
     b.addEventListener("click", function () {

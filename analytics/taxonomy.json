@@ -1,0 +1,425 @@
+{
+  "_about": "Metro Guide Ecosystem unified event taxonomy (v2.0 — multi-network standard shared by Pune, Bengaluru, and future networks). Compatible with Pune Metro Guide's existing GA4/GTM setup while adding multi-network identity (network_id, network_name, platform, environment) and mobile navigation events. Station IDs are URL slugs (stations/<slug>/); line IDs are network line IDs (e.g. purple, green, yellow, pink). No event carries a name, email address, phone number, or unredacted free text.",
+  "network_context": {
+    "network_id": "Stable lowercase network slug (bengaluru, pune, delhi, mumbai). Sent on page_view and every event via pmg_page.",
+    "network_name": "Human-readable metro network name (Bengaluru Metro, Pune Metro). Sent on page_view and every event via pmg_page.",
+    "platform": "Application platform (web). Sent on page_view and every event via pmg_page.",
+    "environment": "Runtime environment derived from host (production, staging, development). Sent on page_view and every event via pmg_page."
+  },
+  "page_context": {
+    "content_group": "Page type: home, planner, map, line_list, line, station_list, station, fares, timings, tickets, guide, places, route_list, route, about, app, 404. Sent with page_view and every event (GA4 built-in Content group dimension).",
+    "content_id": "The page's own slug: a station (nadaprabhu-kempegowda-station-majestic), line (purple-line), route, or guide article. Empty on other pages.",
+    "page_language": "ISO 639-1 language code of the page (en, kn, mr, ...), not the browser language."
+  },
+  "params": {
+    "planner_location": {
+      "type": "dimension",
+      "desc": "Which planner: home, page (/plan/), fares (/fares/), or station (a station page)."
+    },
+    "trigger": {
+      "type": "dimension",
+      "desc": "What started a search: submit, quick_route, shared_link, map_panel, swap, return_trip."
+    },
+    "origin_station": {
+      "type": "dimension",
+      "desc": "Starting station slug ID."
+    },
+    "destination_station": {
+      "type": "dimension",
+      "desc": "Destination station slug ID."
+    },
+    "route": {
+      "type": "dimension",
+      "desc": "origin>destination station slug pair."
+    },
+    "result_status": {
+      "type": "dimension",
+      "desc": "ok, missing_origin, missing_destination, same_station, station_not_open, no_route, data_error."
+    },
+    "total_stops": {
+      "type": "metric",
+      "unit": "STANDARD",
+      "desc": "Stops on the trip."
+    },
+    "interchange_count": {
+      "type": "metric",
+      "unit": "STANDARD",
+      "desc": "Changes of line."
+    },
+    "metro_line": {
+      "type": "dimension",
+      "desc": "Line ID, or lines in travel order joined with > (purple>green). For a station, its lines joined with a space."
+    },
+    "estimated_fare": {
+      "type": "metric",
+      "unit": "STANDARD",
+      "desc": "Lowest official fare for the trip, in rupees."
+    },
+    "estimated_fare_max": {
+      "type": "metric",
+      "unit": "STANDARD",
+      "desc": "Highest official fare (differs where an operator chart prints different fares each way)."
+    },
+    "estimated_duration": {
+      "type": "metric",
+      "unit": "STANDARD",
+      "desc": "Estimated minutes on the train."
+    },
+    "ticket_count": {
+      "type": "dimension",
+      "desc": "1, or 2 when the trip crosses operators."
+    },
+    "field": {
+      "type": "dimension",
+      "desc": "Planner field: from or to."
+    },
+    "search_term": {
+      "type": "builtin",
+      "desc": "What was typed, lower-cased, sent only if it matched at least one public station or list entry; otherwise (no match). Never free text."
+    },
+    "search_type": {
+      "type": "dimension",
+      "desc": "station_list or fare_table."
+    },
+    "search_result_count": {
+      "type": "dimension",
+      "desc": "How many entries matched."
+    },
+    "selection_method": {
+      "type": "dimension",
+      "desc": "list (clicked a suggestion), keyboard (Enter), or typed (exact name, no suggestion picked)."
+    },
+    "station_id": {
+      "type": "dimension",
+      "desc": "Station slug ID."
+    },
+    "station_name": {
+      "type": "dimension",
+      "desc": "Station name in English."
+    },
+    "station_status": {
+      "type": "dimension",
+      "desc": "open or not_open."
+    },
+    "is_interchange": {
+      "type": "dimension",
+      "desc": "true or false."
+    },
+    "selected": {
+      "type": "dimension",
+      "desc": "true when a map line filter is switched on, false when off."
+    },
+    "map_location": {
+      "type": "dimension",
+      "desc": "Page type where the map was used (home, map, line)."
+    },
+    "zoom_method": {
+      "type": "dimension",
+      "desc": "wheel, pinch, button, or reset."
+    },
+    "zoom_level": {
+      "type": "dimension",
+      "desc": "Zoom after the gesture, 1 to 7, one decimal."
+    },
+    "action": {
+      "type": "dimension",
+      "desc": "What was clicked or triggered in a planner result, map panel, or mobile menu (e.g. open_station, return_trip, copy_link, share, show_stops, plan_from, plan_to, station_details, button, escape, link)."
+    },
+    "percent_scrolled": {
+      "type": "builtin",
+      "desc": "25, 50, 75, or 90."
+    },
+    "nav_area": {
+      "type": "dimension",
+      "desc": "Where the link was: header, menu, footer, breadcrumb, guide_toc, map_panel, planner_result, content."
+    },
+    "link_url": {
+      "type": "builtin",
+      "desc": "Link target without query string. Internal links: path only."
+    },
+    "link_domain": {
+      "type": "builtin",
+      "desc": "Link host."
+    },
+    "link_text": {
+      "type": "builtin",
+      "desc": "Visible link text (the site's own copy), up to 100 characters."
+    },
+    "link_type": {
+      "type": "dimension",
+      "desc": "maps, official (configured operator domains such as bmrc.co.in / mahametro), or other."
+    },
+    "promotion_placement": {
+      "type": "dimension",
+      "desc": "Where the app promotion is: hero, showcase, inline, app_page, app_page_end, sticky_banner, planner_result, menu, footer, qr."
+    },
+    "promotion_variant": {
+      "type": "dimension",
+      "desc": "The visitor's variant in the running app-promotion experiment, or none."
+    },
+    "app_platform": {
+      "type": "dimension",
+      "desc": "The store a click goes to or the detected mobile platform: android or ios."
+    },
+    "method": {
+      "type": "builtin",
+      "desc": "email or phone. The address or number is never sent."
+    },
+    "theme": {
+      "type": "dimension",
+      "desc": "light or dark, the theme switched to."
+    },
+    "from_language": {
+      "type": "dimension",
+      "desc": "Source language code (en, kn, mr, ...)."
+    },
+    "to_language": {
+      "type": "dimension",
+      "desc": "Target language code (en, kn, mr, ...)."
+    },
+    "faq_question": {
+      "type": "dimension",
+      "desc": "The question text (the site's own copy), up to 100 characters."
+    },
+    "faq_index": {
+      "type": "dimension",
+      "desc": "Position of the question on the page, from 1."
+    },
+    "place_name": {
+      "type": "dimension",
+      "desc": "Place name in English (OpenStreetMap)."
+    },
+    "place_kind": {
+      "type": "dimension",
+      "desc": "heritage, temple, museum, park, market, etc."
+    },
+    "ad_placement": {
+      "type": "dimension",
+      "desc": "Which ad slot: home_mid, station_mid, guide_mid, guide_hub, places_mid."
+    },
+    "ad_status": {
+      "type": "dimension",
+      "desc": "filled, unfilled, blocked, timeout, error, too_narrow."
+    }
+  },
+  "events": {
+    "page_view": {
+      "group": "General",
+      "scope": "common",
+      "auto": true,
+      "params": [],
+      "desc": "One per page load, sent by the site as soon as GTM loads (a pmg_event through the GA4 event tag, so it carries network and page context). The Google tag's automatic page_view is switched off with gtag('set', {send_page_view: false}), and page_location / page_referrer are set the same way so campaign tags survive consent given on a later page. The planner's ?from=&to= URL update uses replaceState and creates no extra page view."
+    },
+    "scroll_depth": {
+      "group": "General",
+      "scope": "common",
+      "params": ["percent_scrolled"],
+      "desc": "Scrolled past 25, 50, 75, and 90% of the page, once each per page view. Only fires on real scrolling."
+    },
+    "navigation_click": {
+      "group": "General",
+      "scope": "common",
+      "params": ["nav_area", "link_url", "link_text"],
+      "desc": "Click on a link to another page on this site (covers header, menu, footer, breadcrumb, guide_toc, and content internal navigation)."
+    },
+    "mobile_menu_open": {
+      "group": "General",
+      "scope": "common",
+      "params": [],
+      "desc": "Mobile navigation drawer opened from the header menu button."
+    },
+    "mobile_menu_close": {
+      "group": "General",
+      "scope": "common",
+      "params": ["action"],
+      "desc": "Mobile navigation drawer closed (action: button, escape, or link)."
+    },
+    "outbound_link_click": {
+      "group": "General",
+      "scope": "common",
+      "params": ["link_url", "link_domain", "link_type", "nav_area"],
+      "desc": "Click on a link to another site (not Google Play / App Store, not email or phone)."
+    },
+    "contact_click": {
+      "group": "General",
+      "scope": "common",
+      "params": ["method", "nav_area"],
+      "desc": "Click on an email or phone link (never sends the address or phone number)."
+    },
+    "search": {
+      "group": "General",
+      "scope": "common",
+      "params": ["search_type", "search_term", "search_result_count"],
+      "desc": "Typing in the station list filter or a station page's fare-table filter (1.5 s after typing stops, once per term). Zero matches send search_term=(no match) and search_result_count=0."
+    },
+    "station_list_filter": {
+      "group": "General",
+      "scope": "common",
+      "params": ["metro_line"],
+      "desc": "A line chip on the station list. metro_line is empty for 'All lines'."
+    },
+    "faq_expand": {
+      "group": "General",
+      "scope": "common",
+      "params": ["faq_question", "faq_index"],
+      "desc": "A question in a 'Questions' section opened, once per question per page view."
+    },
+    "theme_change": {
+      "group": "General",
+      "scope": "common",
+      "params": ["theme"],
+      "desc": "Light/dark theme toggle."
+    },
+    "language_change": {
+      "group": "General",
+      "scope": "common",
+      "params": ["from_language", "to_language"],
+      "desc": "Language switcher click (e.g. en <-> kn or en <-> mr)."
+    },
+    "app_promotion_view": {
+      "group": "App promotion",
+      "scope": "common",
+      "params": ["promotion_placement", "promotion_variant", "app_platform"],
+      "desc": "An app promotion was seen: half of it on screen for a second (or sticky_banner when it slides in). Once per placement per page."
+    },
+    "app_download_click": {
+      "group": "App promotion",
+      "scope": "common",
+      "key_event": true,
+      "params": ["promotion_placement", "promotion_variant", "app_platform", "link_domain"],
+      "desc": "Click on a store link (Google Play or App Store) from any promotion, footer, or QR redirect. A click, not an install."
+    },
+    "app_promotion_click": {
+      "group": "App promotion",
+      "scope": "common",
+      "params": ["promotion_placement", "promotion_variant", "link_url"],
+      "desc": "Click from an app promotion card or menu item to the /app/ page."
+    },
+    "sticky_banner_dismiss": {
+      "group": "App promotion",
+      "scope": "common",
+      "params": ["promotion_variant"],
+      "desc": "The mobile sticky app banner was dismissed."
+    },
+    "station_search": {
+      "group": "Stations",
+      "scope": "common",
+      "params": ["field", "search_term", "search_result_count", "planner_location"],
+      "desc": "Typing a station name in a planner field (1.5 s after typing stops, once per term). Zero matches send search_term=(no match) and search_result_count=0."
+    },
+    "station_search_result_select": {
+      "group": "Stations",
+      "scope": "common",
+      "params": ["field", "station_id", "station_name", "selection_method", "planner_location"],
+      "desc": "A station chosen in a planner combobox."
+    },
+    "station_directions_click": {
+      "group": "Stations",
+      "scope": "common",
+      "params": ["station_id"],
+      "desc": "'Open in maps' click on a station page (both masthead button and Quick facts link)."
+    },
+    "nearby_places_click": {
+      "group": "Stations",
+      "scope": "common",
+      "params": ["station_id", "place_name", "place_kind"],
+      "desc": "Walking directions to a place in a station page's 'Places near' list (networks with places data)."
+    },
+    "journey_planner_open": {
+      "group": "Journey planner",
+      "scope": "common",
+      "params": ["planner_location"],
+      "desc": "First interaction with a journey planner on the page (focus a field, quick route, swap). Start of the planner funnel."
+    },
+    "journey_search": {
+      "group": "Journey planner",
+      "scope": "common",
+      "params": ["planner_location", "trigger", "origin_station", "destination_station", "result_status"],
+      "desc": "Every attempt to compute a route, including failures (result_status != ok)."
+    },
+    "journey_result_view": {
+      "group": "Journey planner",
+      "scope": "common",
+      "key_event": true,
+      "params": ["planner_location", "trigger", "origin_station", "destination_station", "route", "total_stops", "interchange_count", "metro_line", "estimated_fare", "estimated_fare_max", "estimated_duration", "ticket_count"],
+      "desc": "A route, fare, and estimated time shown. Also serves as the fare calculator result."
+    },
+    "journey_station_swap": {
+      "group": "Journey planner",
+      "scope": "common",
+      "params": ["planner_location"],
+      "desc": "Swap origin and destination button clicked."
+    },
+    "journey_result_click": {
+      "group": "Journey planner",
+      "scope": "common",
+      "params": ["action", "planner_location", "route"],
+      "desc": "Action in a journey result: open_station, return_trip, copy_link, share, show_stops."
+    },
+    "metro_map_view": {
+      "group": "Map",
+      "scope": "common",
+      "params": ["map_location"],
+      "desc": "An interactive map scrolled at least 40% into view, once per page view."
+    },
+    "metro_map_zoom": {
+      "group": "Map",
+      "scope": "common",
+      "params": ["zoom_method", "zoom_level", "map_location"],
+      "desc": "Zoom gesture settled (1 s debounce, max 10 per page view)."
+    },
+    "metro_map_station_select": {
+      "group": "Map",
+      "scope": "common",
+      "params": ["station_id", "station_name", "metro_line", "is_interchange", "station_status", "map_location"],
+      "desc": "A station tapped on the interactive map."
+    },
+    "metro_map_line_select": {
+      "group": "Map",
+      "scope": "common",
+      "params": ["metro_line", "selected", "map_location"],
+      "desc": "A line chip toggled on the map legend."
+    },
+    "metro_map_panel_action": {
+      "group": "Map",
+      "scope": "common",
+      "params": ["action", "station_id", "map_location"],
+      "desc": "Action in the map's station panel: plan_from, plan_to, station_details."
+    },
+    "nearby_attraction_click": {
+      "group": "Travel",
+      "scope": "common",
+      "params": ["station_id", "place_name", "place_kind"],
+      "desc": "Walking directions on a 'Places to visit' page (networks with places data)."
+    },
+    "ad_slot_status": {
+      "group": "Ads",
+      "scope": "common",
+      "params": ["ad_placement", "ad_status"],
+      "desc": "Ad slot resolution status (only when live ads are enabled and analytics consented)."
+    }
+  },
+  "not_separate_events": {
+    "route_planner_open": "journey_planner_open (unified ecosystem standard).",
+    "route_search": "journey_search (unified ecosystem standard).",
+    "route_search_completed": "journey_result_view (unified ecosystem standard).",
+    "route_search_failed": "journey_search with result_status != 'ok'.",
+    "route_details_viewed": "journey_result_click with action='show_stops'.",
+    "route_shared": "journey_result_click with action='share' or 'copy_link'.",
+    "station_selected": "station_search_result_select (combobox) or metro_map_station_select (map).",
+    "station_details_viewed": "page_view with content_group='station' and content_id=<station_slug>.",
+    "station_search_results": "search (search_type='station_list') or station_search (search_result_count).",
+    "search_no_results": "search / station_search with search_result_count=0 and search_term='(no match)'.",
+    "fare_information_viewed": "page_view with content_group='fares' (or journey_result_view with planner_location='fares').",
+    "timetable_viewed": "page_view with content_group='timings'.",
+    "first_last_train_viewed": "page_view with content_group='timings', 'line', or 'station'.",
+    "metro_line_viewed": "page_view with content_group='line' and content_id=<line_slug>.",
+    "interchange_information_viewed": "metro_map_station_select with is_interchange='true' or page_view on interchange station.",
+    "route_map_viewed": "page_view with content_group='map' plus metro_map_view.",
+    "internal_navigation": "navigation_click.",
+    "breadcrumb_click": "navigation_click with nav_area='breadcrumb'.",
+    "external_link_click": "outbound_link_click.",
+    "app_download_cta_view": "app_promotion_view.",
+    "app_store_redirect": "app_download_click with promotion_placement='qr'."
+  }
+}

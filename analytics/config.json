@@ -1,0 +1,14 @@
+{
+  "_comment": "Public network & analytics configuration for Bengaluru Metro Guide. Never put API keys, service-account files, or secrets here. Environment variables PMG_GTM_ID, PMG_GA4_ID, and PMG_CLARITY_ID override the IDs below when running analytics/apply_analytics.py.",
+  "network_id": "bengaluru",
+  "network_name": "Bengaluru Metro",
+  "site_name": "Bengaluru Metro Guide",
+  "platform": "web",
+  "production_host": "bengaluru.metroguide.app",
+  "base_url": "https://bengaluru.metroguide.app",
+  "languages": ["en", "kn"],
+  "official_domains": ["bmrc.co.in", "english.bmrc.co.in"],
+  "gtm_container_id": "GTM-WK33B9XB",
+  "ga4_measurement_id": "G-4T64W3ZT64",
+  "clarity_project_id": "zpqhkgrupz"
+}
