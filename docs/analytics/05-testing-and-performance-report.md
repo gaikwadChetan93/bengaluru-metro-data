@@ -86,10 +86,12 @@ Command: `node analytics/test/chrome_e2e.mjs` (runs real Chrome headless via CDP
 
 ---
 
-## 5. Outstanding External Verification Items
+## 5. Live Production Verification Summary
 
-1. Live GTM container import (`analytics/gtm-container.json`) and Tag Assistant Preview against `GTM-*`.
-2. Live GA4 **DebugView** (`?pmg_debug=1` + Tag Assistant) confirming `network_id`, `network_name`, `platform`, `environment`, and custom metrics populate in GA4.
-3. Live Microsoft Clarity session recording & Balanced masking verification.
-4. Google Search Console DNS TXT verification and live `sitemap.xml` ingestion status for `bengaluru.metroguide.app`.
-5. Google Play Console Store Acquisition referrer attribution once `play_live` becomes `true`.
+1. **Live Headless Chrome (`https://bengaluru.metroguide.app/?pmg_debug=1`):**
+   - Pre-consent: `0` third-party requests.
+   - Post-consent: `gtm.js?id=GTM-WK33B9XB` (`HTTP 200`), `gtag/js?id=G-4T64W3ZT64` (`HTTP 200`), `google-analytics.com/g/collect` (`HTTP 204`), `clarity.ms/tag/zpqhkgrupz` (`HTTP 200`), and `u.clarity.ms/collect` (`HTTP 204`).
+2. **GA4 Realtime (`568144691`):** Confirmed `2` active users, `8` views across 7 paths (`/` and `/kn/` included), `38` events across 12 event types (`page_view`, `scroll_depth`, `navigation_click`, `app_promotion_view`, `faq_expand`, `journey_planner_open`, `journey_search`, `journey_result_view` key event, `station_search_result_select`, `language_change`, `first_visit`, `session_start`), with `network_id = "bengaluru"`, `network_name`, `platform`, `environment`, and route metrics populated. *(DebugView was empty because live test traffic did not run inside Tag Assistant `?gtm_debug` mode.)*
+3. **Microsoft Clarity (`zpqhkgrupz`):** Confirmed **3 live sessions / recordings** arriving from `bengaluru.metroguide.app` (Dashboard/Heatmaps aggregation still completing for brand-new project).
+4. **Google Search Console:** `sc-domain:metroguide.app` verified via Wix DNS TXT; `https://bengaluru.metroguide.app/` verified via HTML tag; `/sitemap.xml` status **Success** (`205` discovered pages); Search Console linked to GA4 (`568144691`).
+5. **Deferred (App not yet live):** Google Play Console Store Acquisition referrer attribution once `play_live` becomes `true`, and Looker Studio dashboard creation once 24–48h of organic/analytics data accrues.
