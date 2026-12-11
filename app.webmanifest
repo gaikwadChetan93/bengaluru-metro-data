@@ -24,6 +24,11 @@
       "platform": "play",
       "url": "https://play.google.com/store/apps/details?id=app.metroguide.bengaluru",
       "id": "app.metroguide.bengaluru"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/in/app/id6845487521",
+      "id": "id6845487521"
     }
   ]
 }
