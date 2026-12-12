@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "personalized": true,
+  "platforms": {"android": true, "ios": true},
+  "placements": {"home_banner": true, "station_banner": true},
+  "rollout_percent": 100
+}
