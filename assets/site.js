@@ -409,14 +409,59 @@
       st("localStorage", key, V);
     }
     var pv = (+st("sessionStorage", "pmg-pv") || 0) + 1; st("sessionStorage", "pmg-pv", String(pv));
-    /* Play links: put the variant in the referrer so Play Console can split installs by it. */
+    /* Play links: put the variant in the referrer so Play Console can split installs by it (skip /download/ buttons, which carry offline campaign UTMs). */
     $$('a[href^="https://play.google.com/store/apps/details"]').forEach(function (a) {
+      if (a.hasAttribute("data-dl-play")) return;
       try {
         var u = new URL(a.href), r = new URLSearchParams(u.searchParams.get("referrer") || "");
         if (V !== "none") r.set("utm_campaign", "web_" + V);
         u.searchParams.set("referrer", r.toString()); a.href = u.href;
       } catch (e) { /* leave it */ }
     });
+    /* /download/ (offline QR & smart landing page): resolves ?c=<campaign_id> + UTMs, keeps both stores clickable,
+       tracks offline_download, and triggers a polite redirect when Android or iOS is detected unless ?stay=1. */
+    var dlPage = $("[data-dl-page]");
+    if (dlPage) {
+      (function () {
+        var cmp = {}; try { cmp = JSON.parse(meta("pmg-campaigns") || "{}"); } catch (e) { /* */ }
+        var defs = cmp.d || {}, map = cmp.c || {}, q = new URLSearchParams(location.search);
+        var cid = (q.get("c") || q.get("cid") || "general").replace(/[^a-z0-9_-]/gi, "").toLowerCase();
+        var rec = map[cid] || map["general"] || {};
+        var src = q.get("utm_source") || rec.utm_source || defs.utm_source || "offline";
+        var med = q.get("utm_medium") || rec.utm_medium || defs.utm_medium || "flyer";
+        var camp = q.get("utm_campaign") || rec.utm_campaign || defs.utm_campaign || "pune_metro_launch";
+        var cont = q.get("utm_content") || rec.utm_content || cid || "general";
+        var dlVar = rec.variant || defs.variant || V || "none";
+        var refStr = "utm_source=" + encodeURIComponent(src) + "&utm_medium=" + encodeURIComponent(med) +
+          "&utm_campaign=" + encodeURIComponent(camp) + "&utm_content=" + encodeURIComponent(cont);
+        try {
+          var lObj = JSON.parse(st("sessionStorage", "pmg-land") || "{}");
+          if (!lObj.q) { lObj.q = refStr; lObj.s = 0; st("sessionStorage", "pmg-land", JSON.stringify(lObj)); }
+        } catch (e) { /* */ }
+        if (location.search) $$("a.lang").forEach(function (a) { a.href = a.getAttribute("href") + location.search; });
+        var playBtn = $("[data-dl-play]", dlPage), iosBtn = $("[data-dl-ios]", dlPage);
+        var playUrl = cfg.play ? cfg.play + "&referrer=" + encodeURIComponent(refStr) : "";
+        var pt = rec.apple_pt || defs.apple_pt || "", ct = (rec.apple_ct_prefix || defs.apple_ct_prefix || "") + cont;
+        var iosUrl = AS ? (pt ? AS + (AS.indexOf("?") > -1 ? "&" : "?") + "pt=" + encodeURIComponent(pt) + "&ct=" + encodeURIComponent(ct) + "&mt=8" : AS) : "";
+        if (playBtn && playUrl) playBtn.href = playUrl;
+        if (iosBtn && iosUrl) iosBtn.href = iosUrl;
+        var and = /Android/i.test(ua), os = IOS ? "ios" : (and ? "android" : "other");
+        dlPage.setAttribute("data-dl-os", os);
+        var status = $("[data-dl-status]", dlPage), cancel = $("[data-dl-cancel]", dlPage);
+        var dest = os === "ios" ? iosUrl : (os === "android" ? playUrl : ""), timer = null;
+        if (status && dest && !/[?&]stay=1(&|$)/.test(location.search)) {
+          status.hidden = false;
+          var txt = $("[data-dl-status-txt]", status);
+          if (txt) txt.textContent = txt.getAttribute(os === "ios" ? "data-ios" : "data-android") || "";
+          timer = setTimeout(function () {
+            track("app_download_click", { promotion_placement: "offline_download", promotion_variant: dlVar, app_platform: os, link_domain: os === "ios" ? "apps.apple.com" : "play.google.com" });
+            location.assign(dest);
+          }, 700);
+          cancel && cancel.addEventListener("click", function () { clearTimeout(timer); status.hidden = true; });
+          [playBtn, iosBtn].forEach(function (b) { b && b.addEventListener("click", function () { clearTimeout(timer); }); });
+        }
+      })();
+    }
     /* /app/?get=qr (the QR code on wide screens): a phone goes straight to its own store. */
     if (/[?&]get=qr(&|$)/.test(location.search)) {
       var and = /Android/i.test(ua), dest = IOS ? AS : and && cfg.play ? cfg.play + "&referrer=" + encodeURIComponent("utm_source=website&utm_medium=desktop_qr&utm_campaign=web" + (V !== "none" ? "_" + V : "")) : "";

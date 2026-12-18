@@ -784,3 +784,34 @@ html:is([lang^=mr],[lang^=kn]) .ad-l{letter-spacing:0;text-transform:none;font-s
 @media (max-width:760px){.ad.on{margin-bottom:64px}.stack>.ad.on{margin-bottom:36px}}
 .ad-view .sb.in{transform:translateY(calc(100% + 30px))}
 @media print{.ad{display:none!important}}
+
+/* ---------- /download/ smart QR landing page ---------- */
+.hd-dl{position:static;background:var(--night);color:#fff}
+.ft-dl{margin-top:0;padding:24px 0;background:var(--night);color:rgba(255,255,255,.72)}
+.dl-hero{background:radial-gradient(800px 420px at 80% 0%,rgba(115,87,255,.28),transparent 65%),radial-gradient(600px 360px at 10% 100%,rgba(36,217,208,.16),transparent 60%),linear-gradient(165deg,#0C1022 0%,#151B42 56%,#202653 100%);color:#fff;padding:clamp(32px,5vw,60px) 0 clamp(44px,6vw,72px)}
+.dl-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media (max-width:860px){.dl-grid{grid-template-columns:minmax(0,1fr)}}
+.dl-grid>*{min-width:0}
+.dl-brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.dl-brand img{width:56px;height:56px;border-radius:14px;box-shadow:0 12px 26px rgba(0,0,0,.4)}
+.dl-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.06;margin:0 0 12px}
+.dl-hero .lead{color:rgba(255,255,255,.8);margin:0 0 20px}
+.dl-status{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 18px;padding:12px 16px;border-radius:16px;background:rgba(36,217,208,.14);border:1px solid rgba(36,217,208,.35);color:#C9FAF6;font-size:14px;font-weight:600}
+.dl-status[hidden]{display:none}
+.dl-status .btn-ghost{color:#fff;min-height:34px;padding:0 12px;font-size:13px}
+.dl-badges{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.dl-badges .play-badge,.dl-badges .as-badge,.dl-badges .as-btn{display:inline-flex!important}
+.dl-badges .play-badge img{width:auto;height:50px}
+.dl-badges .as-badge img{height:50px;width:auto}
+@media (max-width:440px){.dl-badges .play-badge img,.dl-badges .as-badge img{height:44px}}
+[data-dl-os="ios"] [data-dl-ios]{order:-1;box-shadow:0 0 0 2.5px var(--cyan)}
+[data-dl-os="android"] [data-dl-play]{order:-1;box-shadow:0 0 0 2.5px var(--cyan)}
+.dl-feats{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.dl-feats li{display:flex;align-items:center;gap:10px;font-size:15px;color:rgba(255,255,255,.86)}
+.dl-feats .fi{background:rgba(255,255,255,.12);color:var(--cyan)}
+.dl-phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:440px;margin:0 auto}
+.dl-phones .phone{border-radius:28px;padding:7px}
+.dl-phones .phone img{border-radius:21px}
+.dl-fine{margin:18px 0 0;font-size:13px;color:rgba(255,255,255,.64)}
+.dl-web{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.dl-web .btn-ghost{color:#fff}
