@@ -1,0 +1,25 @@
+# Bengaluru Metro Guide
+
+> An independent, unofficial guide to Namma Metro, Bengaluru's metro (not affiliated with BMRCL): routes, 88 stations on the Purple, Green, Yellow and Pink lines, fares (₹10–90 by stations travelled), first and last trains. English and Kannada. Data snapshot built on 7 December 2026. Verify fares and timings at the station.
+
+## Pages
+
+- [Journey planner and fare calculator](https://bengaluru.metroguide.app/plan/): link a trip as /plan/?from=<station-slug>&to=<station-slug>
+- [Network map](https://bengaluru.metroguide.app/map/)
+- [Lines](https://bengaluru.metroguide.app/lines/)
+- [Stations](https://bengaluru.metroguide.app/stations/): one page per station at /stations/<station-slug>/, with the fare to every other station
+- [Timings: first and last trains](https://bengaluru.metroguide.app/timings/)
+- [Fares](https://bengaluru.metroguide.app/fares/)
+- [How to buy tickets](https://bengaluru.metroguide.app/tickets/)
+- [The app (Android and iPhone)](https://bengaluru.metroguide.app/app/)
+- [About and sources](https://bengaluru.metroguide.app/about/)
+- [ಕನ್ನಡ (Kannada)](https://bengaluru.metroguide.app/kn/)
+
+## Data
+
+- [metro.json](https://bengaluru.metroguide.app/metro.json): lines, stations (English and Kannada names, positions), fares, timetables and sources; Open Database License
+- [updates.json](https://bengaluru.metroguide.app/updates.json): service and ticketing news, each with its source
+
+## Optional
+
+- [Privacy policy](https://bengaluru.metroguide.app/privacy.html)

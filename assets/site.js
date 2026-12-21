@@ -236,11 +236,10 @@
     /* ---- the banner and the settings panel (non-modal; equal weight for yes and no) ---- */
     var BANNER_I18N = {
       mr: {
-        title: LOCAL_SITE + " अधिक चांगले करण्यास मदत करा",
-        a_intro: "तुमची परवानगी असल्यास आम्ही Google Analytics ने भेटी मोजतो आणि कोणती पाने आणि सुविधा वापरल्या जातात ते पाहतो.",
-        r_intro: "Microsoft Clarity ने पाने कशी वापरली जातात (क्लिक आणि स्क्रोल) ते पाहतो; तुम्ही टाइप केलेले लपवले जाते.",
-        tail: ADL ? "या साइटवरील जाहिराती Google कडून येतात आणि तुम्ही परवानगी दिल्याशिवाय वैयक्तिकृत नसतात. खाते लागत नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला."
-          : "जाहिराती नाहीत, खाते नाही. हा निर्णय पानाच्या तळाशी 'गोपनीयता सेटिंग्ज' मधून कधीही बदला.",
+        title: "गोपनीयता निवडा",
+        short_ar: "आकडेवारी आणि जाहिरातींसाठी पर्यायी कुकीज.",
+        short_a: "साइट सुधारण्यासाठी पर्यायी आकडेवारी कुकीज.",
+        short_r: "साइट सुधारण्यासाठी पर्यायी सत्र रेकॉर्डिंग.",
         more: "गोपनीयता धोरण", all: "सर्व स्वीकारा", none: "नाकारा", choose: "निवडा", save: "निवड जतन करा",
         a_name: "आकडेवारी (Google Analytics)", a_desc: "भेटी आणि वापरलेली पाने व सुविधा मोजते. _ga कुकीज, 13 महिन्यांपर्यंत.",
         r_name: "सत्र रेकॉर्डिंग आणि हीटमॅप (Microsoft Clarity)", r_desc: "क्लिक, स्क्रोल आणि पानाची मांडणी नोंदवते. टाइप केलेला मजकूर लपवला जातो. _clck/_clsk कुकीज, 1 वर्षापर्यंत.",
@@ -248,23 +247,21 @@
         saved: "तुमची निवड जतन झाली."
       },
       kn: {
-        title: LOCAL_SITE + " ಅನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡಿ",
-        a_intro: "ನಿಮ್ಮ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ, ಭೇಟಿಗಳನ್ನು ಎಣಿಸಲು ಮತ್ತು ಯಾವ ಪುಟಗಳು ಹಾಗೂ ಸೌಲಭ್ಯಗಳನ್ನು ಬಳಸಲಾಗುತ್ತಿದೆ ಎಂಬುದನ್ನು ತಿಳಿಯಲು ನಾವು Google Analytics ಅನ್ನು ಬಳಸುತ್ತೇವೆ.",
-        r_intro: "ಪುಟಗಳನ್ನು ಹೇಗೆ ಬಳಸಲಾಗುತ್ತಿದೆ (ಕ್ಲಿಕ್‌ಗಳು ಮತ್ತು ಸ್ಕ್ರೋಲಿಂಗ್) ಎಂಬುದನ್ನು Microsoft Clarity ತೋರಿಸುತ್ತದೆ; ನೀವು ಟೈಪ್ ಮಾಡುವುದು ಮರೆಮಾಡಲ್ಪಡುತ್ತದೆ.",
-        tail: ADL ? "ಈ ಸೈಟ್‌ನಲ್ಲಿನ ಜಾಹೀರಾತುಗಳು Google ನಿಂದ ಬರುತ್ತವೆ ಮತ್ತು ನೀವು ಅನುಮತಿಸದ ಹೊರತು ವೈಯಕ್ತೀಕರಿಸಲಾಗುವುದಿಲ್ಲ. ಖಾತೆ ಬೇಡ. ಪ್ರತಿ ಪುಟದ ಕೆಳಭಾಗದಲ್ಲಿರುವ 'ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು' ಮೂಲಕ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಿ."
-          : "ಜಾಹೀರಾತುಗಳಿಲ್ಲ, ಖಾತೆ ಬೇಡ. ಪ್ರತಿ ಪುಟದ ಕೆಳಭಾಗದಲ್ಲಿರುವ 'ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು' ಮೂಲಕ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಿ.",
-        more: "ಗೌಪ್ಯತಾ ನೀತಿ", all: "ಎಲ್ಲಾ ಅನುಮತಿಸಿ", none: "ಎಲ್ಲಾ ನಿರಾಕರಿಸಿ", choose: "ಆಯ್ಕೆಮಾಡಿ", save: "ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ",
+        title: "ಗೌಪ್ಯತಾ ಆಯ್ಕೆಗಳು",
+        short_ar: "ಅನಾಲಿಟಿಕ್ಸ್ ಮತ್ತು ಜಾಹೀರಾತುಗಳಿಗಾಗಿ ಐಚ್ಛಿಕ ಕುಕೀಗಳು.",
+        short_a: "ಸೈಟ್ ಸುಧಾರಿಸಲು ಐಚ್ಛಿಕ ಅನಾಲಿಟಿಕ್ಸ್ ಕುಕೀಗಳು.",
+        short_r: "ಸೈಟ್ ಸುಧಾರಿಸಲು ಐಚ್ಛಿಕ ಸೆಷನ್ ರೆಕॉर्डಿಂಗ್.",
+        more: "ಗೌಪ್ಯತಾ ನೀತಿ", all: "ಎಲ್ಲಾ ಅನುಮತಿಸಿ", none: "ನಿರಾಕರಿಸಿ", choose: "ಆಯ್ಕೆಮಾಡಿ", save: "ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ",
         a_name: "ಅನಾಲಿಟಿಕ್ಸ್ (Google Analytics)", a_desc: "ಭೇಟಿಗಳನ್ನು ಮತ್ತು ಬಳಸಿದ ಪುಟಗಳು ಹಾಗೂ ಸೌಲಭ್ಯಗಳನ್ನು ಎಣಿಸುತ್ತದೆ. _ga ಕುಕೀಗಳು, 13 ತಿಂಗಳುಗಳವರೆಗೆ.",
         r_name: "ಸೆಷನ್ ರಿಪ್ಲೇ ಮತ್ತು ಹೀಟ್‌ಮ್ಯಾಪ್‌ಗಳು (Microsoft Clarity)", r_desc: "ಕ್ಲಿಕ್‌ಗಳು, ಸ್ಕ್ರೋಲಿಂಗ್ ಮತ್ತು ಪುಟದ ವಿನ್ಯಾಸವನ್ನು ದಾಖಲಿಸುತ್ತದೆ. ಟೈಪ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಮರೆಮಾಡಲಾಗುತ್ತದೆ. _clck/_clsk ಕುಕೀಗಳು, 1 ವರ್ಷದವರೆಗೆ.",
         p_name: "ವೈಯಕ್ತೀಕರಿಸಿದ ಜಾಹೀರಾತುಗಳು (Google AdSense)", p_desc: "ಇತರ ಸೈಟ್‌ಗಳಲ್ಲಿನ ನಿಮ್ಮ ಹಿಂದಿನ ಚಟುವಟಿಕೆಯನ್ನು ಬಳಸಿಕೊಂಡು Google ಜಾಹೀರಾತುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲು ಅನುಮತಿಸುತ್ತದೆ.",
         saved: "ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಉಳಿಸಲಾಗಿದೆ."
       },
       en: {
-        title: "Help improve " + SITE_NAME,
-        a_intro: "With your OK, we use Google Analytics to count visits and see which pages and features people use.",
-        r_intro: "Microsoft Clarity shows us how pages are used (clicks and scrolling), with anything you type hidden.",
-        tail: ADL ? "Ads on this site come from Google and aren't personalised unless you allow it. No account needed. Change your mind any time under Privacy settings at the bottom of every page."
-          : "No ads, no account. Change your mind any time under Privacy settings at the bottom of every page.",
+        title: "Privacy choices",
+        short_ar: "Optional analytics & ads help improve " + SITE_NAME + ".",
+        short_a: "Optional analytics help improve " + SITE_NAME + ".",
+        short_r: "Optional usage recording helps improve " + SITE_NAME + ".",
         more: "Privacy policy", all: "Allow all", none: "Reject all", choose: "Choose", save: "Save choices",
         a_name: "Analytics (Google Analytics)", a_desc: "Counts visits and which pages and features are used. _ga cookies, up to 13 months.",
         r_name: "Session replay and heatmaps (Microsoft Clarity)", r_desc: "Records clicks, scrolling and page layout so we can fix what's confusing. Typed text is hidden. _clck/_clsk cookies, up to a year.",
@@ -281,9 +278,10 @@
       var opt = function (k, name, desc) {
         return '<label class="cc-opt"><input type="checkbox" data-cc-k="' + k + '"' + (cur[k] ? " checked" : "") + '><span><b>' + esc(name) + "</b><small>" + esc(desc) + "</small></span></label>";
       };
+      var msg = ADL ? T.short_ar : (GTM ? T.short_a : T.short_r);
       box = d.createElement("section");
       box.className = "cc"; box.setAttribute("aria-label", T.title); box.setAttribute("data-nosnippet", "");
-      box.innerHTML = '<div class="cc-in"><p class="cc-t">' + esc(T.title) + "</p><p>" + esc((GTM ? T.a_intro + " " : "") + (CLR ? T.r_intro + " " : "") + T.tail) +
+      box.innerHTML = '<div class="cc-in"><p class="cc-t">' + esc(T.title) + "</p><p>" + esc(msg) +
         ' <a href="' + ROOT + 'privacy.html#website">' + esc(T.more) + "</a></p>" +
         '<div class="cc-opts"' + (focus ? "" : " hidden") + ">" + (GTM ? opt("a", T.a_name, T.a_desc) : "") + (CLR ? opt("r", T.r_name, T.r_desc) : "") + (ADL ? opt("p", T.p_name, T.p_desc) : "") + "</div>" +
         '<div class="cc-act"><button type="button" class="btn btn-sm" data-cc="all">' + esc(T.all) + '</button><button type="button" class="btn btn-sm" data-cc="none">' + esc(T.none) +
