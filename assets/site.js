@@ -3,8 +3,8 @@
    interactive map, search and filters, and motion (off under reduced-motion).
    Third parties (Google Tag Manager → GA4, Microsoft Clarity) load only after the
    visitor opts in; see the analytics section and ANALYTICS_SETUP.md. Ads (Google
-   AdSense) load only after the consent banner has been answered; see the ads section
-   and ADS_SETUP.md. */
+   AdSense) are non-personalised unless the visitor allows personalised ads in the
+   banner; see the ads section and ADS_SETUP.md. */
 (function () {
   "use strict";
   window.PMG = 1;
@@ -237,7 +237,7 @@
     var BANNER_I18N = {
       mr: {
         title: "गोपनीयता निवडा",
-        short_ar: "आकडेवारी आणि जाहिरातींसाठी पर्यायी कुकीज.",
+        short_ar: "आकडेवारी आणि वैयक्तिकृत जाहिरातींसाठी पर्यायी कुकीज.",
         short_a: "साइट सुधारण्यासाठी पर्यायी आकडेवारी कुकीज.",
         short_r: "साइट सुधारण्यासाठी पर्यायी सत्र रेकॉर्डिंग.",
         more: "गोपनीयता धोरण", all: "सर्व स्वीकारा", none: "नाकारा", choose: "निवडा", save: "निवड जतन करा",
@@ -248,7 +248,7 @@
       },
       kn: {
         title: "ಗೌಪ್ಯತಾ ಆಯ್ಕೆಗಳು",
-        short_ar: "ಅನಾಲಿಟಿಕ್ಸ್ ಮತ್ತು ಜಾಹೀರಾತುಗಳಿಗಾಗಿ ಐಚ್ಛಿಕ ಕುಕೀಗಳು.",
+        short_ar: "ಅನಾಲಿಟಿಕ್ಸ್ ಮತ್ತು ವೈಯಕ್ತೀಕರಿಸಿದ ಜಾಹೀರಾತುಗಳಿಗಾಗಿ ಐಚ್ಛಿಕ ಕುಕೀಗಳು.",
         short_a: "ಸೈಟ್ ಸುಧಾರಿಸಲು ಐಚ್ಛಿಕ ಅನಾಲಿಟಿಕ್ಸ್ ಕುಕೀಗಳು.",
         short_r: "ಸೈಟ್ ಸುಧಾರಿಸಲು ಐಚ್ಛಿಕ ಸೆಷನ್ ರೆಕॉर्डಿಂಗ್.",
         more: "ಗೌಪ್ಯತಾ ನೀತಿ", all: "ಎಲ್ಲಾ ಅನುಮತಿಸಿ", none: "ನಿರಾಕರಿಸಿ", choose: "ಆಯ್ಕೆಮಾಡಿ", save: "ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ",
@@ -259,7 +259,7 @@
       },
       en: {
         title: "Privacy choices",
-        short_ar: "Optional analytics & ads help improve " + SITE_NAME + ".",
+        short_ar: "Optional analytics & personalised ads help improve " + SITE_NAME + ".",
         short_a: "Optional analytics help improve " + SITE_NAME + ".",
         short_r: "Optional usage recording helps improve " + SITE_NAME + ".",
         more: "Privacy policy", all: "Allow all", none: "Reject all", choose: "Choose", save: "Save choices",
@@ -555,9 +555,11 @@
      A slot's space is reserved only while that spot is still below the screen, and an empty slot collapses
      only while it's below the screen, so ads never move what the visitor is looking at.
        placeholder: a grey box of the real size; nothing is fetched.
-       live (production host only): once the consent banner has been answered, Google's script loads the
-       first time a slot is within a screen of view; non-personalised (requestNonPersonalizedAds=1) unless
-       the visitor allowed personalised ads. Unfilled, blocked or failed slots collapse quietly.
+       live (production host only): Google's script loads the first time a slot is within a screen of view,
+       whether or not the banner has been answered; non-personalised (requestNonPersonalizedAds=1) unless
+       the visitor allowed personalised ads. The unit takes the slot's width and a fixed height (Google's
+       "expandable width, fixed height" code), so more ad sizes can bid. Unfilled, blocked or failed slots
+       collapse quietly.
      A slot already on screen, or scrolled past, stays empty for that page view. One ad_slot_status per slot. */
   (function () {
     var slots = $$(".ad[data-ad]");
@@ -606,11 +608,12 @@
       if (mode === "placeholder") { var adLbl = ({ mr: "जाहिरात पूर्वदृश्य", kn: "ಜಾಹೀರಾತು ಪೂರ್ವವೀಕ್ಷಣೆ" })[LG] || "Ad preview"; box.innerHTML = "<span>" + adLbl + " · " + w + "×" + h + "</span>"; return; }
       var ins = d.createElement("ins");
       ins.className = "adsbygoogle";
-      ins.style.cssText = "display:inline-block;width:" + w + "px;height:" + h + "px";
+      // Expandable width, fixed height (AdSense help 9183363): any ad that fits the reserved box can serve.
+      ins.style.cssText = "display:block;min-width:" + (h > 90 ? 300 : 728) + "px;max-width:" + w + "px;width:100%;height:" + h + "px";
       ins.setAttribute("data-ad-client", cfg.c);
       ins.setAttribute("data-ad-slot", (cfg.s || {})[el.getAttribute("data-ad")] || "");
       box.appendChild(ins);
-      var done = function (st) { clearTimeout(timer); mo.disconnect(); report(el, st); if (st !== "filled") collapse(el); };
+      var done = function (st) { clearTimeout(timer); mo.disconnect(); report(el, st); if (st === "filled") box.classList.add("f"); else collapse(el); };
       var mo = new MutationObserver(function () { var st = ins.getAttribute("data-ad-status"); if (st === "filled" || st === "unfilled") done(st); });
       mo.observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
       // No answer at all (a blocker that stubs the script, a stalled network): treat it as blocked.
@@ -636,7 +639,7 @@
       }, { rootMargin: "0px 0px 100% 0px" });
       slots.forEach(function (el) { io.observe(anchor(el)); });
     };
-    if (mode === "live") A.answered(start); else start();
+    start();
   })();
 
   /* Search terms leave the page only when they matched public text (a station name or list
