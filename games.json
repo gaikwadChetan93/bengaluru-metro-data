@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "platforms": {"android": true, "ios": true},
+  "rollout_percent": 100
+}

@@ -1,0 +1,11 @@
+{
+  "packs": {
+    "puzzles": {
+      "bytes": 1136989,
+      "file": "games/packs/puzzles-1.zip",
+      "sha256": "e199c21a99cbb90908626e384b8ee995b0894779e50960eaaf01f1b22346a274",
+      "version": 1
+    }
+  },
+  "schema": 1
+}
