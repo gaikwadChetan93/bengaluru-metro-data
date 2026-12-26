@@ -3,6 +3,6 @@
   "enabled": true,
   "personalized": true,
   "platforms": {"android": true, "ios": true},
-  "placements": {"home_banner": true, "station_banner": true},
+  "placements": {"home_banner": true, "station_banner": true, "games_hub_native": false, "game_over_interstitial": false, "game_second_chance": false, "places_native": false, "updates_native": false},
   "rollout_percent": 100
 }
