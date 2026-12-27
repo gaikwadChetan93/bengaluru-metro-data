@@ -4,9 +4,19 @@
   "prompt_cooldown_hours": 72,
   "android": {
     "enabled": true,
-    "latest_version": "0.1.0",
+    "latest_version": "2.2.1",
     "minimum_supported_version": "0.1.0",
     "force_update_enabled": false,
-    "store_url": "https://play.google.com/store/apps/details?id=app.metroguide.bengaluru"
+    "store_url": "https://play.google.com/store/apps/details?id=app.metroguide.bengaluru",
+    "release_notes": [
+      "Opens faster, and scrolling is smoother",
+      "Screens open and switch more quickly",
+      "Small fixes and polish"
+    ],
+    "release_notes_kn": [
+      "ಆ್ಯಪ್ ಈಗ ವೇಗವಾಗಿ ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಸ್ಕ್ರೋಲಿಂಗ್ ಇನ್ನಷ್ಟು ಸುಗಮವಾಗಿದೆ",
+      "ಪರದೆಗಳು ಈಗ ಬೇಗನೆ ತೆರೆಯುತ್ತವೆ ಮತ್ತು ಬದಲಾಗುತ್ತವೆ",
+      "ಸಣ್ಣ ಸುಧಾರಣೆಗಳು"
+    ]
   }
 }
