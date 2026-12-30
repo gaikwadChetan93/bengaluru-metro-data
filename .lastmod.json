@@ -1,818 +1,818 @@
 {
 "": {
-"date": "2026-12-07",
-"hash": "621a11514deb0894e6a8fe7319cbd7e967b88667"
+"date": "2026-12-28",
+"hash": "30a8b8877279565ceaf2ded0e29c4a51511f5ec7"
 },
 "about/": {
-"date": "2026-12-07",
-"hash": "146f503d2d80cae4991e12dc0229c1561fae9e4e"
+"date": "2026-12-28",
+"hash": "7f85a2f805d470e34e6f76b435f6fb54f2293135"
 },
 "app/": {
-"date": "2026-12-07",
-"hash": "a40d6e7c849a8f12a639644321b77b009a7302bd"
+"date": "2026-12-28",
+"hash": "8cc27ed14ba14cb1966f775af9d31bfbffca9803"
 },
 "fares/": {
-"date": "2026-12-07",
-"hash": "b344770ac559c6ff47544ce234a043d28c6a4191"
+"date": "2026-12-28",
+"hash": "95965cb5b9c4b8ca582a36ce45b27c16051d0069"
 },
 "kn/": {
-"date": "2026-12-07",
-"hash": "4da25c6b65e7deca2d819da0819958abe4b01d58"
+"date": "2026-12-28",
+"hash": "0b77df8bdcf1147707c6cf08cf8ccdb73dc0bbbb"
 },
 "kn/about/": {
-"date": "2026-12-07",
-"hash": "5cefecc76d21d278b5d2893b3394e1903b679f57"
+"date": "2026-12-28",
+"hash": "a40c161451802881137185da706e11332e74808c"
 },
 "kn/app/": {
-"date": "2026-12-07",
-"hash": "fac7a407068956739ff73a7539c5c17c81a36890"
+"date": "2026-12-28",
+"hash": "63f80d713df5bb132a8c28ca54720c3249f07d69"
 },
 "kn/fares/": {
-"date": "2026-12-07",
-"hash": "05db0ec7765be7080bc0a95661055546226b72f4"
+"date": "2026-12-28",
+"hash": "0917c4393a480433aea4d6670f6afaabe7aae111"
 },
 "kn/lines/": {
-"date": "2026-12-07",
-"hash": "6bc69260e4321117bb92352fcf7c008e6b194eeb"
+"date": "2026-12-28",
+"hash": "ef27672d3b93175182092111a70f55bab323d537"
 },
 "kn/lines/green-line/": {
-"date": "2026-12-07",
-"hash": "c48ce79f9c219e02adb70cdc2d09b925054ed112"
+"date": "2026-12-28",
+"hash": "959fd639258ec2638c9814163ef4b14ccee09511"
 },
 "kn/lines/pink-line/": {
-"date": "2026-12-07",
-"hash": "d23eeb2afcdbba1c00fe67d51777bf389edda556"
+"date": "2026-12-28",
+"hash": "87b7de38e12a6cbe4f6993eff9432f30f72df0f9"
 },
 "kn/lines/purple-line/": {
-"date": "2026-12-07",
-"hash": "16399ca4eec16a9729ddde235cd223941da7a0f3"
+"date": "2026-12-28",
+"hash": "bcf4b7032a59a492505ed8e9e1d5f642daed1c9f"
 },
 "kn/lines/yellow-line/": {
-"date": "2026-12-07",
-"hash": "93764d7b004d0242f89fb559ed2d6e6dce3614b7"
+"date": "2026-12-28",
+"hash": "9f135cd67819773d5550bb441bac3aff57edb3d7"
 },
 "kn/map/": {
-"date": "2026-12-07",
-"hash": "9c1fa93bd1c89f8aee1ea29a85df07039c265eea"
+"date": "2026-12-28",
+"hash": "44b142b328d66eece4b8deeeb08fc16ed7bbc537"
 },
 "kn/plan/": {
-"date": "2026-12-07",
-"hash": "56435f0ae31bb2e402d0b86dd81a0c5c431d2ff7"
+"date": "2026-12-28",
+"hash": "11e5f61297853ecd81ffedb5989f670194f36bf7"
 },
 "kn/stations/": {
-"date": "2026-12-07",
-"hash": "eed80922d4085ddc537002807d86d807ce002fd9"
+"date": "2026-12-28",
+"hash": "642f58bcaf2bef21f7e9b73cb4d5c10fd54ef524"
 },
 "kn/stations/attiguppe/": {
-"date": "2026-12-07",
-"hash": "7ca38f76bc74efd0bfa3376b4312966c74ada75c"
+"date": "2026-12-28",
+"hash": "6fd4634cf6b5f73a65cb7bd9c3b839551ad1545a"
 },
 "kn/stations/baiyappanahalli/": {
-"date": "2026-12-07",
-"hash": "b6f94189f19a8150327632837cbc5ae883e4435f"
+"date": "2026-12-28",
+"hash": "136a6e50aa6074873b229fdf295f19193a709f94"
 },
 "kn/stations/banashankari/": {
-"date": "2026-12-07",
-"hash": "4a876c40f112c8e599843894840a267200134cc9"
+"date": "2026-12-28",
+"hash": "fe5d83b057e5475c87ac998f4bbc540f6374fdeb"
 },
 "kn/stations/benniganahalli/": {
-"date": "2026-12-07",
-"hash": "6f36802d907018f6767829a048c67bcf614f6650"
+"date": "2026-12-28",
+"hash": "85b3a099c67117f2c1080b5d9396912814662f62"
 },
 "kn/stations/beratena-agrahara/": {
-"date": "2026-12-07",
-"hash": "f53c165a0e66aa9b321cef9f58373c71b975297c"
+"date": "2026-12-28",
+"hash": "4e66a794fdf1eedf31da5395c8dfb3d0ecc99134"
 },
 "kn/stations/bilekahalli-iimb/": {
-"date": "2026-12-07",
-"hash": "483fa295788dc806884289b8781c59fe824cd3ab"
+"date": "2026-12-28",
+"hash": "9bb29948c6b10ccd4e4c1f642b70214cd4246c57"
 },
 "kn/stations/biocon-hebbagodi/": {
-"date": "2026-12-07",
-"hash": "ede568fb7842fdbba841bde56c85c6d928185f16"
+"date": "2026-12-28",
+"hash": "9e72c59c28c7ca56d60d4291524ad994a9183174"
 },
 "kn/stations/bommanahalli/": {
-"date": "2026-12-07",
-"hash": "8d8fc614a220c581b64af47fc3360d0b32f2d5bf"
+"date": "2026-12-28",
+"hash": "caa777c44350b87b78d023ea5b2f6cf7233aa55e"
 },
 "kn/stations/btm-layout/": {
-"date": "2026-12-07",
-"hash": "b53c1815ca1914af928c409a91d04cf5e6bb1b16"
+"date": "2026-12-28",
+"hash": "58ee8b6552005e983b0d62faf337fcd8f5bbdf07"
 },
 "kn/stations/central-silk-board/": {
-"date": "2026-12-07",
-"hash": "49469e84d4dc1d31b6fcdef9704db986faa8fdf3"
+"date": "2026-12-28",
+"hash": "1bf0208c8d7a8d3c3242e6cc364f4b6d4b1cb395"
 },
 "kn/stations/challaghatta/": {
-"date": "2026-12-07",
-"hash": "2792f05906b032551cb9d590ff36d8a866a816be"
+"date": "2026-12-28",
+"hash": "8b3495543ec96fbda91320d13e7e5f673cfcb270"
 },
 "kn/stations/chickpete/": {
-"date": "2026-12-07",
-"hash": "1f3db0ff93d3710f54c0594a68042139556939e8"
+"date": "2026-12-28",
+"hash": "03afbf86bf80becc25c930173c5ca7cad02383ba"
 },
 "kn/stations/chikkabidarakallu/": {
-"date": "2026-12-07",
-"hash": "25c8bf8dfad65e2fb30816d28276e960b581a42f"
+"date": "2026-12-28",
+"hash": "b00f18388671b31ad8e8b660c14ce7a5b12f0fa8"
 },
 "kn/stations/cubbon-park/": {
-"date": "2026-12-07",
-"hash": "ed4ac0ab4d0003ffba3f8e200d83c5b1f01eadef"
+"date": "2026-12-28",
+"hash": "f6b65152fc0e65f0cd315b00f5656e5c032a6509"
 },
 "kn/stations/dasarahalli/": {
-"date": "2026-12-07",
-"hash": "f265ab60b856d939a634f3439f25f5e14f4e13a9"
+"date": "2026-12-28",
+"hash": "00eafb39d38559e08ee2330b2d4bf6842542ebc6"
 },
 "kn/stations/deepanjali-nagar/": {
-"date": "2026-12-07",
-"hash": "ee9926b3b7b3917d61074375c9c28fce3d16ea00"
+"date": "2026-12-28",
+"hash": "3d775941b58023d8eee75797942453a7d7401e99"
 },
 "kn/stations/delta-electronics-bommasandra/": {
-"date": "2026-12-07",
-"hash": "d8b9fba3a7a056475c4c1a94359f95590b8150f7"
+"date": "2026-12-28",
+"hash": "c06146918777bf20b8a4e858bfeec2688a2d34fd"
 },
 "kn/stations/doddakallasandra/": {
-"date": "2026-12-07",
-"hash": "aee2a2f228d134a794cd865e7e98dd3b249cd341"
+"date": "2026-12-28",
+"hash": "7a5f601bc2ca75f4bd916ca9eeee38c84a6c4ec5"
 },
 "kn/stations/dr-b-r-ambedkar-station-vidhana-soudha/": {
-"date": "2026-12-07",
-"hash": "4510848b14867a4409884e52335b031f96239127"
+"date": "2026-12-28",
+"hash": "62a8c25dad9e22801fde83f92f2139360d0f4604"
 },
 "kn/stations/electronic-city/": {
-"date": "2026-12-07",
-"hash": "57f20124180757358e8db9340cb9c3e586ed3f80"
+"date": "2026-12-28",
+"hash": "a571240f1659e43ed5b6d4607e6231b9d983eefe"
 },
 "kn/stations/garudacharpalya/": {
-"date": "2026-12-07",
-"hash": "1c3a5c5df12ec0f33226a9e64551fe84b120d02d"
+"date": "2026-12-28",
+"hash": "2b837dfa5b0ab2d96f2a5da3b24ab6c5b8e225ca"
 },
 "kn/stations/goraguntepalya/": {
-"date": "2026-12-07",
-"hash": "eb050d7be54d5610a8548b43e3c17e5f5abf5f99"
+"date": "2026-12-28",
+"hash": "5fd4f8ad0eb0864d040174dd0bbea5ab289245fe"
 },
 "kn/stations/halasuru/": {
-"date": "2026-12-07",
-"hash": "5b544064282e870e18f40a8ae79606e080aadb05"
+"date": "2026-12-28",
+"hash": "94460d4a69e96f3a50a86a7ab8ecdd892cd6fa42"
 },
 "kn/stations/hongasandra/": {
-"date": "2026-12-07",
-"hash": "1c4d0afd449e733e0c260c65e2f919c9104ee48c"
+"date": "2026-12-28",
+"hash": "133dfb408954a31c3202d86a5b009399eaf9acd2"
 },
 "kn/stations/hoodi/": {
-"date": "2026-12-07",
-"hash": "42cd04480eef9dc0675f64e9dd96f2d6399d469d"
+"date": "2026-12-28",
+"hash": "ba6fa73f69ee43cb81d2575a119b4be2129983ed"
 },
 "kn/stations/hopefarm-channasandra/": {
-"date": "2026-12-07",
-"hash": "f6fab3cc58350b6b8a212d9403ab100224a7956d"
+"date": "2026-12-28",
+"hash": "8b97bf3dbd998f455a924cfcf96298b2c3b21913"
 },
 "kn/stations/hosa-road/": {
-"date": "2026-12-07",
-"hash": "3a02b99871b5d476253ca2f6c02e0aedbb45db87"
+"date": "2026-12-28",
+"hash": "7fc5b4a3165d4e7194f340e2dbde7691de6f34c3"
 },
 "kn/stations/hulimavu/": {
-"date": "2026-12-07",
-"hash": "4b37590224db420da3b680dd107958b4245adc4e"
+"date": "2026-12-28",
+"hash": "27853c8c54c26da18c77d68a60663ca5369a64a6"
 },
 "kn/stations/huskur-road/": {
-"date": "2026-12-07",
-"hash": "1c89cdc5b14b1b178289815f70db8e153acf6316"
+"date": "2026-12-28",
+"hash": "2f06e852dc72e2728f5f2af627cef45957f81338"
 },
 "kn/stations/indiranagar/": {
-"date": "2026-12-07",
-"hash": "3f29466496180e7d8908d7f418b21b8e52a5613a"
+"date": "2026-12-28",
+"hash": "3fdd2158da79ae1dfbf9b1e5e80b66de89156622"
 },
 "kn/stations/infosys-foundation-konappana-agrahara/": {
-"date": "2026-12-07",
-"hash": "cebfdb52d1dd63953aa40c804c96011620ed8574"
+"date": "2026-12-28",
+"hash": "5554a81b9f8b95d70a09e34939969d78ae051205"
 },
 "kn/stations/jalahalli/": {
-"date": "2026-12-07",
-"hash": "426705d8fea32d3549a2a9fd1fef6d60d449e547"
+"date": "2026-12-28",
+"hash": "c2dd49693a2c7fc6b153eb069d4bc97b1204c1e9"
 },
 "kn/stations/jaya-prakash-nagar/": {
-"date": "2026-12-07",
-"hash": "d2b14b1b817fbb5c792915552ae93f725031a107"
+"date": "2026-12-28",
+"hash": "bbbb9c57393c4cfeee471771dc4bda3b8dc28577"
 },
 "kn/stations/jayadeva-hospital/": {
-"date": "2026-12-07",
-"hash": "4ac4255ec3b1a99c178a64977111e33ba9aa804c"
+"date": "2026-12-28",
+"hash": "63745148e53ea184d34fd4b18296031cc822cb8a"
 },
 "kn/stations/jayanagar/": {
-"date": "2026-12-07",
-"hash": "351a6bf790252028740379784b7cbd3100e75978"
+"date": "2026-12-28",
+"hash": "ca0e59c0946004a85c041ad77c982f0832578ce2"
 },
 "kn/stations/jnanabharathi/": {
-"date": "2026-12-07",
-"hash": "2ef36f8680d0d5abb1e81a58d3c9ef0b020e9c4a"
+"date": "2026-12-28",
+"hash": "4a483225537cc0b27772fc971460059df480daba"
 },
 "kn/stations/kadugodi-tree-park/": {
-"date": "2026-12-07",
-"hash": "06469843c0724683e11e5ed7dd1baa9f316eee7c"
+"date": "2026-12-28",
+"hash": "bbd96667179262aafe84d4ad957319eb7cd7c060"
 },
 "kn/stations/kalena-agrahara/": {
-"date": "2026-12-07",
-"hash": "93b8af56f1bd89e85d909cb7d3663700e50f0a66"
+"date": "2026-12-28",
+"hash": "0c7698799d50d022906966c9b161aec3c2514ab6"
 },
 "kn/stations/kengeri-bus-terminal/": {
-"date": "2026-12-07",
-"hash": "eabe345bde037bbdab3e1af051dabab7f7288d60"
+"date": "2026-12-28",
+"hash": "9558500c37fe434bd7d1190ea8b2c81f3da71967"
 },
 "kn/stations/kengeri/": {
-"date": "2026-12-07",
-"hash": "74fde03c9a8523f7286edc654d6ee4a65826c113"
+"date": "2026-12-28",
+"hash": "7fb04e6e10e18862a01cc0650f134c364afe9051"
 },
 "kn/stations/konanakunte-cross/": {
-"date": "2026-12-07",
-"hash": "85ca8e320bc0480766c4e03530b2d8a7f0adb74d"
+"date": "2026-12-28",
+"hash": "19efa57d55d002a461a6aacaf935a2930cbe7a80"
 },
 "kn/stations/krantivira-sangolli-rayanna-railway-station/": {
-"date": "2026-12-07",
-"hash": "04d217f022b4acb20dc9fefc4145645cc0533c6e"
+"date": "2026-12-28",
+"hash": "00139ad38057d87493dea99ff227b2e55b43baa0"
 },
 "kn/stations/krishna-rajendra-market/": {
-"date": "2026-12-07",
-"hash": "713e96ca986671617a9fbf8c37341581ecdbd02d"
+"date": "2026-12-28",
+"hash": "67420650b11ba4c76e58e668de3684c9beb24adc"
 },
 "kn/stations/krishnarajapura/": {
-"date": "2026-12-07",
-"hash": "55597e24091100a52a3c5748df452364acf53be2"
+"date": "2026-12-28",
+"hash": "dd94a4afe8fd7728d9c428ca4ce97f4b7573489d"
 },
 "kn/stations/kudlu-gate/": {
-"date": "2026-12-07",
-"hash": "8afc66f669794dfdda451d55b01d69bfb7c19082"
+"date": "2026-12-28",
+"hash": "058b2041db20f7e4e7c89a5a255d2591c7a7564f"
 },
 "kn/stations/kundalahalli/": {
-"date": "2026-12-07",
-"hash": "c878180f2247ff23139df3d15190bfa911de7579"
+"date": "2026-12-28",
+"hash": "40240c2e286a16ee2ab61e312f65defc9ffc7d84"
 },
 "kn/stations/lalbagh/": {
-"date": "2026-12-07",
-"hash": "d0679109996ea7483043add85d382b724a2dcb18"
+"date": "2026-12-28",
+"hash": "4899a7f18323603ae800813925c6e3f761bf223e"
 },
 "kn/stations/madavara/": {
-"date": "2026-12-07",
-"hash": "63c9a57b3b22f9018a35c5c73cab3bb44d536255"
+"date": "2026-12-28",
+"hash": "bd8710148b7de93129b7910769f9f31083c89772"
 },
 "kn/stations/magadi-road/": {
-"date": "2026-12-07",
-"hash": "e1f84efcd75363acf67b9473142bdca1e339bdb9"
+"date": "2026-12-28",
+"hash": "46e3d6e1fb37d861e4a960b0252fc5b1beefda70"
 },
 "kn/stations/mahakavi-kuvempu-road/": {
-"date": "2026-12-07",
-"hash": "8d9ae0c453e5c4cb1b40be61a49788bf1499db67"
+"date": "2026-12-28",
+"hash": "1533ed682e370c763c4722082827bb1661a4271d"
 },
 "kn/stations/mahalakshmi/": {
-"date": "2026-12-07",
-"hash": "177f48d2281785ef7c1ac9adc680746c01ba9652"
+"date": "2026-12-28",
+"hash": "a50f8bbef4c88ab20779957e9e72b1da4b899256"
 },
 "kn/stations/mahatma-gandhi-road/": {
-"date": "2026-12-07",
-"hash": "dcf81956ca92017f3ae59dc3cc4a2d520d970b38"
+"date": "2026-12-28",
+"hash": "0d102ab95acdbc7cdab442d0f8878e3cb598404c"
 },
 "kn/stations/manjunathanagara/": {
-"date": "2026-12-07",
-"hash": "8d5871dcc624785de80b1fb0ae6bb5c30a69bfd3"
+"date": "2026-12-28",
+"hash": "3ea6736ffbbb78782bc7b9beb0104b3adfdc9121"
 },
 "kn/stations/mantri-square-sampige-road/": {
-"date": "2026-12-07",
-"hash": "0423fc4094312d3e3dbc19de2922a13d06097d81"
+"date": "2026-12-28",
+"hash": "4d2f16346a9dc0fd430fb0f1dad650759e176294"
 },
 "kn/stations/mysore-road/": {
-"date": "2026-12-07",
-"hash": "07e6b24df878a4ce12a25bff167bad29eccbfa82"
+"date": "2026-12-28",
+"hash": "ef422c05936b87de958e861d2d12c3c839e6dc70"
 },
 "kn/stations/n-s-palya-jp-nagar-4th-phase/": {
-"date": "2026-12-07",
-"hash": "7b98022f7e84c138001af498f98ef51bbed2d5fd"
+"date": "2026-12-28",
+"hash": "805ae2c9dc81a7a3b45e64e498eab241580b8db0"
 },
 "kn/stations/nadaprabhu-kempegowda-station-majestic/": {
-"date": "2026-12-07",
-"hash": "700d279d93eabc16bb2a2e9d8167df33913e947b"
+"date": "2026-12-28",
+"hash": "ff4e44c4becd626d57ccc5e5291f82176e6be23a"
 },
 "kn/stations/nagasandra/": {
-"date": "2026-12-07",
-"hash": "2ff1189b70c837e2f857fbc79cebc6f7a422062e"
+"date": "2026-12-28",
+"hash": "21c01676eea1e65ab66e55201b6b89d777ec9918"
 },
 "kn/stations/nallurahalli/": {
-"date": "2026-12-07",
-"hash": "9935456a79e1eba0f437e181af3530b0015fab5e"
+"date": "2026-12-28",
+"hash": "fd8fbf4aa9a5c631df1639b16089c93948d9872c"
 },
 "kn/stations/national-college/": {
-"date": "2026-12-07",
-"hash": "b21396e907ba767d41062c298411896b8a74333f"
+"date": "2026-12-28",
+"hash": "9fd0bdb13225ee7f0d989f119743915ff8a8a68e"
 },
 "kn/stations/pantharapalya-nayandahalli/": {
-"date": "2026-12-07",
-"hash": "5f56d4099e393a93de7116246cdb90aded5b6fdd"
+"date": "2026-12-28",
+"hash": "139becc72a30c03d229481cf63ecb4e853c464e2"
 },
 "kn/stations/pattanagere/": {
-"date": "2026-12-07",
-"hash": "674c03c0668fa6fb9cecb8636374528912402118"
+"date": "2026-12-28",
+"hash": "c722b18b992845d86dc514380a5eba10a030c9ed"
 },
 "kn/stations/pattandur-agrahara/": {
-"date": "2026-12-07",
-"hash": "f24c2a9dd1f5c6255635d1baa02702500f0517d5"
+"date": "2026-12-28",
+"hash": "1e4d3d687869e90571990bdeb703b46a93a4f4b2"
 },
 "kn/stations/peenya-industry/": {
-"date": "2026-12-07",
-"hash": "8f3ab72e8eee56e6d049cc224618bed0f3fc85c7"
+"date": "2026-12-28",
+"hash": "f8ef514944a9b1155cc37870e007a3312dabc639"
 },
 "kn/stations/peenya/": {
-"date": "2026-12-07",
-"hash": "53d37f03253e06a4747c77898e031de1e1566686"
+"date": "2026-12-28",
+"hash": "7b32fae523168abf6d5c6aa614babb5e57b532ba"
 },
 "kn/stations/ragigudda/": {
-"date": "2026-12-07",
-"hash": "d857250949bec6d4ef44b56fbc5261887db76df5"
+"date": "2026-12-28",
+"hash": "2a0b34c39bd60672373624c756ca6fe884d694c5"
 },
 "kn/stations/rajajinagar/": {
-"date": "2026-12-07",
-"hash": "515a5d392217cda3c61e14cacc20f58c6343bcbc"
+"date": "2026-12-28",
+"hash": "6fafb29a17809730c17697cccfe65d8490c11d07"
 },
 "kn/stations/rajarajeshwari-nagar/": {
-"date": "2026-12-07",
-"hash": "06d2186cd9ea596e1a6b32b695c8508f980780bd"
+"date": "2026-12-28",
+"hash": "23015c5055f2aad3dec23962fd1ac9433c416972"
 },
 "kn/stations/rashtreeya-vidyalaya-road/": {
-"date": "2026-12-07",
-"hash": "41d3ec267bb6302518a8aa9ab36f2b8f79e14a3a"
+"date": "2026-12-28",
+"hash": "5783e4d5d29fad61248bf2bfb7b94d91b041e0b8"
 },
 "kn/stations/s-g-palya-suddagunte-palya/": {
-"date": "2026-12-07",
-"hash": "d7a9d285ea86c08272462ab48a05583256cbd961"
+"date": "2026-12-28",
+"hash": "7a49cde3de4fe1fef49322dbf8fd183b8d3fc217"
 },
 "kn/stations/sandal-soap-factory/": {
-"date": "2026-12-07",
-"hash": "e1e566a48f480966b065760297182b00bd779321"
+"date": "2026-12-28",
+"hash": "1ff0fd9dec709b41dbcd76a5d03e5faf4026fb3b"
 },
 "kn/stations/seetharampalya/": {
-"date": "2026-12-07",
-"hash": "f77c6d34568ec4f19ce1bc8601d4deb298938c0f"
+"date": "2026-12-28",
+"hash": "66c15b0a995bffcbf1f10e9ad5d9864fa7050828"
 },
 "kn/stations/silk-institute/": {
-"date": "2026-12-07",
-"hash": "fcd79b2b2db0f885a4c24ffd6c5a82cff26a2bf8"
+"date": "2026-12-28",
+"hash": "831851f9eeb1d906e51f42d699fa78060ee2c999"
 },
 "kn/stations/singasandra/": {
-"date": "2026-12-07",
-"hash": "7cfcc7daaa9dc38b7f010fa57b52b26d02a8dc7a"
+"date": "2026-12-28",
+"hash": "92e2ede6d53fc714cd0417fdeee257da8d42806d"
 },
 "kn/stations/singayyanapalya/": {
-"date": "2026-12-07",
-"hash": "881e75a423906223aed6540af96dfb1d887f643e"
+"date": "2026-12-28",
+"hash": "c9e5cc27b7fe4a9333197f1e4eafe75bbed5ae4f"
 },
 "kn/stations/sir-m-visvesvaraya-stn-central-college/": {
-"date": "2026-12-07",
-"hash": "458c9aad6d9031cee064172d529a10a10c823219"
+"date": "2026-12-28",
+"hash": "ca2aee50b4ff07e4d2903fdb5ada706146b5f48c"
 },
 "kn/stations/south-end-circle/": {
-"date": "2026-12-07",
-"hash": "88216d0b0eb956baa8c39b4af161166d9d993541"
+"date": "2026-12-28",
+"hash": "a96871598d5c22ca16d2f0c03ff133c58ff0354b"
 },
 "kn/stations/sri-balagangadharanatha-swamiji-station-hosahalli/": {
-"date": "2026-12-07",
-"hash": "ddac18e5018c054e759e135dd90d7ba68dd97c1e"
+"date": "2026-12-28",
+"hash": "21f66dd0f7b28f9c46112f77d9aa49ad348f2e51"
 },
 "kn/stations/sri-sathya-sai-hospital/": {
-"date": "2026-12-07",
-"hash": "43fbff971d58952cc014bca32a5aa40846bfd05d"
+"date": "2026-12-28",
+"hash": "9302f525382bce63fa857fec1c4db2197dbbb73f"
 },
 "kn/stations/srirampura/": {
-"date": "2026-12-07",
-"hash": "002c5adfb5357b9b55085fa84789f122ca846fbb"
+"date": "2026-12-28",
+"hash": "ec384d2c9d565dd91f528c383b9a979dea5c5997"
 },
 "kn/stations/swami-vivekananda-road/": {
-"date": "2026-12-07",
-"hash": "7948479d7c0c6ffbee55f86bed578396d2670afe"
+"date": "2026-12-28",
+"hash": "8dde95d4f7558ae6ef4b624f48f52d88c31734bd"
 },
 "kn/stations/thalaghattapura/": {
-"date": "2026-12-07",
-"hash": "6fe6f381f5fb6cc4bb8de1e7032a587f50853f5c"
+"date": "2026-12-28",
+"hash": "e5f1107b3f8b8a094ac9fa5147677fc017cc887d"
 },
 "kn/stations/trinity/": {
-"date": "2026-12-07",
-"hash": "1898b626548d604878ef0a6bebd357457c10b542"
+"date": "2026-12-28",
+"hash": "8b191788df2853d4a8d8d1706591436334de5dd6"
 },
 "kn/stations/vajarahalli/": {
-"date": "2026-12-07",
-"hash": "0721c4e22c714428d1e8edfe75118fd734fd3ebb"
+"date": "2026-12-28",
+"hash": "2eee2a3543a8b9b7037a601420da2bb24c11e709"
 },
 "kn/stations/vijayanagar/": {
-"date": "2026-12-07",
-"hash": "ce9ae0bbec33c2113c36b9375cd86b58578fac05"
+"date": "2026-12-28",
+"hash": "235f15b8c32a7cfed7d21d521b03d34d71eebaab"
 },
 "kn/stations/whitefield-kadugodi/": {
-"date": "2026-12-07",
-"hash": "635fdda70b66bdb2c340ac70764b218bb2ee7923"
+"date": "2026-12-28",
+"hash": "e64abc1daa1c94ed5029ed31cbdf76bda0cdcc35"
 },
 "kn/stations/yelachenahalli/": {
-"date": "2026-12-07",
-"hash": "51d16927e4e795b174c86f01c30ce9604bcfb0f7"
+"date": "2026-12-28",
+"hash": "dab3d9ec36ff966dcfe57b670ffdcf315dac2421"
 },
 "kn/stations/yeshwantpur/": {
-"date": "2026-12-07",
-"hash": "a19e8951019ebc604e026708d53c7b9f93842cdf"
+"date": "2026-12-28",
+"hash": "f9d829680094123f654d13f856a834e29a506499"
 },
 "kn/tickets/": {
-"date": "2026-12-07",
-"hash": "b963271a89a9787c85e9519c127aa9c7886c5ded"
+"date": "2026-12-28",
+"hash": "ba4ea45f5bb58842245cf0a3924c308e13d782de"
 },
 "kn/timings/": {
-"date": "2026-12-07",
-"hash": "d1bce4305e6a8ffc42be0b5fa5e64d1ab8dcb7dc"
+"date": "2026-12-28",
+"hash": "340358ff661e610da56e1a1c8a4f3e2ea9923bb7"
 },
 "lines/": {
-"date": "2026-12-07",
-"hash": "4e3883d0610220af82fc223f038e5f7ede39afd3"
+"date": "2026-12-28",
+"hash": "b3b34491914d37e3c730fd335a7908674f2ba562"
 },
 "lines/green-line/": {
-"date": "2026-12-07",
-"hash": "25eaf5705add54a573096ecde6a585ed873d796f"
+"date": "2026-12-28",
+"hash": "ceb019026634f551e0fe78ce902b2dd4734b7c78"
 },
 "lines/pink-line/": {
-"date": "2026-12-07",
-"hash": "763be07b2bd690d45982f8ac888b140732b9844d"
+"date": "2026-12-28",
+"hash": "8397f4352496c93cad0c4f9d9ed10382aefa644b"
 },
 "lines/purple-line/": {
-"date": "2026-12-07",
-"hash": "d708681bce6707ffd9c3accaa0f5e4deff783da6"
+"date": "2026-12-28",
+"hash": "c3d789cacdf49785903e7f04dff0bcc1e71f691c"
 },
 "lines/yellow-line/": {
-"date": "2026-12-07",
-"hash": "516815460002801ff1700a46cacf6300a7e442ac"
+"date": "2026-12-28",
+"hash": "145d70a994db5595a1f82924dd4a105a67bd19b2"
 },
 "map/": {
-"date": "2026-12-07",
-"hash": "fabedca7a95c7678d95a002fad69f5f2cc93de31"
+"date": "2026-12-28",
+"hash": "adba243c49adb53ee19bd82efd0816cfcfe0137e"
 },
 "plan/": {
-"date": "2026-12-07",
-"hash": "53e823e4e7366d29c7aa358fec94b0e20d8cb3e6"
+"date": "2026-12-28",
+"hash": "707cc6e44164bbff65c78dd0c2594bba10a65252"
 },
 "stations/": {
-"date": "2026-12-07",
-"hash": "9009577b00e110f21ba98bc720372cb3a66a9753"
+"date": "2026-12-28",
+"hash": "a38ea473d4ec877dc519f436e7398d2a028e00c0"
 },
 "stations/attiguppe/": {
-"date": "2026-12-07",
-"hash": "ce4f9b163782d05dc2c1fa9f95957df54f74bf53"
+"date": "2026-12-28",
+"hash": "d408a739ddd29666cb6f5c4b9216ccbfc29dcced"
 },
 "stations/baiyappanahalli/": {
-"date": "2026-12-07",
-"hash": "fa2b718d3e893d026201a06181b43b85f02ce82f"
+"date": "2026-12-28",
+"hash": "b9df1a1cef70e518771fc7e69542a2695537f104"
 },
 "stations/banashankari/": {
-"date": "2026-12-07",
-"hash": "4dd5b2911682c0095d6561b6e66e8e20e311246a"
+"date": "2026-12-28",
+"hash": "26f7cd98cb4bf75ce131691f3d97f60d0e0fbe68"
 },
 "stations/benniganahalli/": {
-"date": "2026-12-07",
-"hash": "782b170ba74207a7621152fe9d3a045ce1c2417f"
+"date": "2026-12-28",
+"hash": "758823903988b819894e7f9e6e2b93c16cb6a92b"
 },
 "stations/beratena-agrahara/": {
-"date": "2026-12-07",
-"hash": "38e33d78e979b13cc5fe18ea1368385f4485e936"
+"date": "2026-12-28",
+"hash": "a63ccf9b0b14ee715b5eca17c8c75529cf0f1201"
 },
 "stations/bilekahalli-iimb/": {
-"date": "2026-12-07",
-"hash": "77dda039be5944700e08d38615a02ee2e78e2648"
+"date": "2026-12-28",
+"hash": "d986434f249a1f77b8e81994b5d0cc4d22e05adc"
 },
 "stations/biocon-hebbagodi/": {
-"date": "2026-12-07",
-"hash": "286ab8e35c14aed12d6e86589a0d5d41b810aebe"
+"date": "2026-12-28",
+"hash": "549641e8e716a421a527a36a5a351d2f8c04eb2b"
 },
 "stations/bommanahalli/": {
-"date": "2026-12-07",
-"hash": "9c1951d685516fc8bfadb4d255f975721cd33a0f"
+"date": "2026-12-28",
+"hash": "f42a433099ef864425f45ecbb9fa16f392edc2a4"
 },
 "stations/btm-layout/": {
-"date": "2026-12-07",
-"hash": "dc25f541ffecfaaf133f97328dd0371288d8a615"
+"date": "2026-12-28",
+"hash": "8db88c2a9f5ac1dea324d86a9e4cf964ccf042d0"
 },
 "stations/central-silk-board/": {
-"date": "2026-12-07",
-"hash": "5133316eb38c03e35dc2f00f0baf87c4396d6d37"
+"date": "2026-12-28",
+"hash": "274f4eb15483adfcdcea23efb0b88746400560c7"
 },
 "stations/challaghatta/": {
-"date": "2026-12-07",
-"hash": "b88be972ef13e25112ea8442f0c60c3ba5c5fc6d"
+"date": "2026-12-28",
+"hash": "6c4c332a7bd0b14450f0daf5a0feb4cc8d777064"
 },
 "stations/chickpete/": {
-"date": "2026-12-07",
-"hash": "05982eb3422074f83c44e473b356e02202b019c6"
+"date": "2026-12-28",
+"hash": "c55ad4c8c9939f7538f60076787862dcbdee7818"
 },
 "stations/chikkabidarakallu/": {
-"date": "2026-12-07",
-"hash": "07f3d57f428c788c9514e11881ebbde77db161aa"
+"date": "2026-12-28",
+"hash": "f3012b4011a1e240e36e91189f3dda7cadd8a4bb"
 },
 "stations/cubbon-park/": {
-"date": "2026-12-07",
-"hash": "728e288b885e9c2fb7334637dae3555bb938c6be"
+"date": "2026-12-28",
+"hash": "44798376d0943c8ac1bc7499ccac859268726594"
 },
 "stations/dasarahalli/": {
-"date": "2026-12-07",
-"hash": "b78b9575fab73700ce6cc58ed80af577c1bc4276"
+"date": "2026-12-28",
+"hash": "34ba22886b0c84b0ec9019786be8705241a29ee3"
 },
 "stations/deepanjali-nagar/": {
-"date": "2026-12-07",
-"hash": "0733e3ffcaee1628e521cd463ee62a3a44322e48"
+"date": "2026-12-28",
+"hash": "9f1030dedc0717fd4da48858a702b726a4f3eaa2"
 },
 "stations/delta-electronics-bommasandra/": {
-"date": "2026-12-07",
-"hash": "f8a5e375fcdc85afbb5cde70afa99470d0a5e6a4"
+"date": "2026-12-28",
+"hash": "33d88490ce125a1f595f266e911c34b68bb4f980"
 },
 "stations/doddakallasandra/": {
-"date": "2026-12-07",
-"hash": "62b39d260a6de0d92a5d3f13abd070e791df8f67"
+"date": "2026-12-28",
+"hash": "cde248ce93a75b62f6f94013fbb06cb95cd0ccb6"
 },
 "stations/dr-b-r-ambedkar-station-vidhana-soudha/": {
-"date": "2026-12-07",
-"hash": "1b9a4d7a0d0b963096da42fa6ad6146a9d4dd5f0"
+"date": "2026-12-28",
+"hash": "5560ed7c8beea083982e423c4f18cc3287f93c27"
 },
 "stations/electronic-city/": {
-"date": "2026-12-07",
-"hash": "b3aaafa1607897a7187b4cdd6514b873ef75c80b"
+"date": "2026-12-28",
+"hash": "670c73ab83d9ebcd7ad68f641a0e225589544584"
 },
 "stations/garudacharpalya/": {
-"date": "2026-12-07",
-"hash": "2f68e3f8c3fb74af39115c2c2f09f129f8b4d53e"
+"date": "2026-12-28",
+"hash": "d9047ac419df0c429331a41133b762b4c45f9e4d"
 },
 "stations/goraguntepalya/": {
-"date": "2026-12-07",
-"hash": "233783e187f89124ef1cd00c110831ca2f588177"
+"date": "2026-12-28",
+"hash": "471a8e5b3aead8f33f09b8eeb5e9e10207648adc"
 },
 "stations/halasuru/": {
-"date": "2026-12-07",
-"hash": "8c274828753b02ef1621167ada2e5ae1d009b0a4"
+"date": "2026-12-28",
+"hash": "a19089566d16e693ff916d5957a14b17353bb0ca"
 },
 "stations/hongasandra/": {
-"date": "2026-12-07",
-"hash": "1de29fc213dfa016c4acc936f5b9863c4a581c41"
+"date": "2026-12-28",
+"hash": "a9042b0b4c389767c79bee69a32cc26a24294e7c"
 },
 "stations/hoodi/": {
-"date": "2026-12-07",
-"hash": "59e27ecf204c84168fc80d4d66271ef6d1203353"
+"date": "2026-12-28",
+"hash": "de02b7db0935dc715fa058c0ae302ce921be4e53"
 },
 "stations/hopefarm-channasandra/": {
-"date": "2026-12-07",
-"hash": "c9757facbb147b5c9f486e756dab2dd15f97310c"
+"date": "2026-12-28",
+"hash": "787647625b0bb8932d1e402aa774b34523fb620c"
 },
 "stations/hosa-road/": {
-"date": "2026-12-07",
-"hash": "dbe5f1b27eb8daa24a325f20a800e36b4cdd9a5c"
+"date": "2026-12-28",
+"hash": "cd9cb0aaa10ed52982cd0912a00492b507225eac"
 },
 "stations/hulimavu/": {
-"date": "2026-12-07",
-"hash": "e8c5edb008ab7172b6f2e13f3f8aa8ac89375fc7"
+"date": "2026-12-28",
+"hash": "ec6c74bd4728903401deb2734ca0fa21737b9fc0"
 },
 "stations/huskur-road/": {
-"date": "2026-12-07",
-"hash": "f47d8d017e03fbcaa04411462355289ab01fbc79"
+"date": "2026-12-28",
+"hash": "9d6895285580d35780405b14e3f6ffff78315480"
 },
 "stations/indiranagar/": {
-"date": "2026-12-07",
-"hash": "3515054698714966bb01ead7d094fdd7d6db58ff"
+"date": "2026-12-28",
+"hash": "702b9064238b5f981e0ef3abf8fcf10c41fd1b5c"
 },
 "stations/infosys-foundation-konappana-agrahara/": {
-"date": "2026-12-07",
-"hash": "190d66743cad44ddf079504d375b2708745c009f"
+"date": "2026-12-28",
+"hash": "67a7b588a44988dee4359d3e3e65f838b49ba77c"
 },
 "stations/jalahalli/": {
-"date": "2026-12-07",
-"hash": "5ffe8c879012354ab22668f9278626979cc4b8ff"
+"date": "2026-12-28",
+"hash": "5afa9ff16753186ec28b5cc989d1686a18301ff7"
 },
 "stations/jaya-prakash-nagar/": {
-"date": "2026-12-07",
-"hash": "4c02100193cb9d4c0fabb0678b0fe5d2b2d08438"
+"date": "2026-12-28",
+"hash": "045909fc645f1a66b94254f2ee97108f44ca8c8e"
 },
 "stations/jayadeva-hospital/": {
-"date": "2026-12-07",
-"hash": "1b8d816c90e760f88dd3d56b9d72023d0aed215c"
+"date": "2026-12-28",
+"hash": "8ad69007c7d7d7ac0ec55f48fa85403176dab815"
 },
 "stations/jayanagar/": {
-"date": "2026-12-07",
-"hash": "556f462ed84a65c372000a3590ed8765726cdbba"
+"date": "2026-12-28",
+"hash": "e6aea6a01f2cda89d830ec28bae2ad860fe4e831"
 },
 "stations/jnanabharathi/": {
-"date": "2026-12-07",
-"hash": "9347c675f1d19644c9fc81d22a997c766085a387"
+"date": "2026-12-28",
+"hash": "56daf93499b0b66556bc7169f3a40d506dfdfb02"
 },
 "stations/kadugodi-tree-park/": {
-"date": "2026-12-07",
-"hash": "f631ea926b0653936e4cc4376d28d83225c0b8e1"
+"date": "2026-12-28",
+"hash": "496724cf4ffb8f87f1b51f3bd51e9092872b7c70"
 },
 "stations/kalena-agrahara/": {
-"date": "2026-12-07",
-"hash": "ae4595e65459d77b3663ce37f377d37f9ab34586"
+"date": "2026-12-28",
+"hash": "897706bd5d5bd7c7ecc3302235a7bc7b52977cd1"
 },
 "stations/kengeri-bus-terminal/": {
-"date": "2026-12-07",
-"hash": "a37bf62c1fca9fafd611e0eeed99cf56784469b5"
+"date": "2026-12-28",
+"hash": "9371f879eeb1b89fb01ca281321501674c8ebaf0"
 },
 "stations/kengeri/": {
-"date": "2026-12-07",
-"hash": "ab95de892863d03e1b07c57e7840a84e7da5a3bc"
+"date": "2026-12-28",
+"hash": "326819555004282e0a93b6ca21d8828550e30262"
 },
 "stations/konanakunte-cross/": {
-"date": "2026-12-07",
-"hash": "7aeb5a25c9e490ed023a4bcfc16bfac212c6eb8c"
+"date": "2026-12-28",
+"hash": "3f29371dccac14ecbebf9466599f60b563710d76"
 },
 "stations/krantivira-sangolli-rayanna-railway-station/": {
-"date": "2026-12-07",
-"hash": "38f49f2adbe224bfda2ccb714593475b923af457"
+"date": "2026-12-28",
+"hash": "f4c13ce5e996228cbc888a77928dae8fb82eb611"
 },
 "stations/krishna-rajendra-market/": {
-"date": "2026-12-07",
-"hash": "3e51a1bba7cb4d770f2568cefeee299580d0677e"
+"date": "2026-12-28",
+"hash": "1f82f19c3df74511dbc1eb7606dd48c5942c1d15"
 },
 "stations/krishnarajapura/": {
-"date": "2026-12-07",
-"hash": "d6da8658a1173940321ecb2fa2e8d50a07113b0c"
+"date": "2026-12-28",
+"hash": "803eef22fa11e3a9e778f335d0be549a132915ac"
 },
 "stations/kudlu-gate/": {
-"date": "2026-12-07",
-"hash": "8dc0bf74f8f42cc29bee8e3ec393bead468b96a1"
+"date": "2026-12-28",
+"hash": "c7e5250aa1a2787e2877c4f4676fef73d2e47486"
 },
 "stations/kundalahalli/": {
-"date": "2026-12-07",
-"hash": "f0fa5e6b88becaad7fbed4e750367c48dd236a05"
+"date": "2026-12-28",
+"hash": "138502c59227aefb905741fb6bcffb4124f53c47"
 },
 "stations/lalbagh/": {
-"date": "2026-12-07",
-"hash": "96d8c17091955eb57c6d1c8f2273eec2541dd077"
+"date": "2026-12-28",
+"hash": "a1e979462797ba7f3b615d661251a6cb263719d1"
 },
 "stations/madavara/": {
-"date": "2026-12-07",
-"hash": "38f120cee3bcf593ea38b03373cdea10807d0e0a"
+"date": "2026-12-28",
+"hash": "a0bbf07002c5a61bcc6ffb5a059af1efb70aaa26"
 },
 "stations/magadi-road/": {
-"date": "2026-12-07",
-"hash": "f770b26956be667aa411b22232c181dc8483c512"
+"date": "2026-12-28",
+"hash": "6f8409d0191522da9550328ef5af49a0eba33760"
 },
 "stations/mahakavi-kuvempu-road/": {
-"date": "2026-12-07",
-"hash": "1e3b017e14986d8f73c7b72276ab40a8cab605d0"
+"date": "2026-12-28",
+"hash": "efd11f6021b1cc7ce5c3396128aa57bf5855779a"
 },
 "stations/mahalakshmi/": {
-"date": "2026-12-07",
-"hash": "8331100a9fdd86b2d4c962b78d942e64d6c46dbc"
+"date": "2026-12-28",
+"hash": "8e26cc45953dd6802e5856a41f5f973d49451869"
 },
 "stations/mahatma-gandhi-road/": {
-"date": "2026-12-07",
-"hash": "f4d7b784bbd89fc9516965887c1dfccf714dfc9c"
+"date": "2026-12-28",
+"hash": "0513b64c29c100d3089e8c4270c65ea161f43c65"
 },
 "stations/manjunathanagara/": {
-"date": "2026-12-07",
-"hash": "9d1931190722afebbdec1a1e85b62f06e638a75b"
+"date": "2026-12-28",
+"hash": "24f7bac2eea7bacd2e66cf54c19d86f1c54a53fe"
 },
 "stations/mantri-square-sampige-road/": {
-"date": "2026-12-07",
-"hash": "02e9bd3e0fb16d439db9910b89ef191f20b1193a"
+"date": "2026-12-28",
+"hash": "4f492c011bfe248b1adb578a4855da54d2d6ca45"
 },
 "stations/mysore-road/": {
-"date": "2026-12-07",
-"hash": "492659467ed05427532cd90b6b2a20e190b07037"
+"date": "2026-12-28",
+"hash": "ae7b16a0c3a31bc9ada78ba1d44934edb0548070"
 },
 "stations/n-s-palya-jp-nagar-4th-phase/": {
-"date": "2026-12-07",
-"hash": "66d51e9aac06d008eeb04c406a0f2320e2c4bd47"
+"date": "2026-12-28",
+"hash": "07bbfcd80988812854ebdd5392bdf531cbb0c75c"
 },
 "stations/nadaprabhu-kempegowda-station-majestic/": {
-"date": "2026-12-07",
-"hash": "680d9cef5f72392bc3dabffdd288fb573bf02b43"
+"date": "2026-12-28",
+"hash": "793fb3f5aec3ceef96197e54a6b79b7451daac61"
 },
 "stations/nagasandra/": {
-"date": "2026-12-07",
-"hash": "34a6faf6eafbd8e81230aa8757a41197181931c4"
+"date": "2026-12-28",
+"hash": "41e3c295d63571bc5fbf674ed87b1032179bc4cd"
 },
 "stations/nallurahalli/": {
-"date": "2026-12-07",
-"hash": "174d317c83c577ec84d61dd005a7093662b9ddc2"
+"date": "2026-12-28",
+"hash": "a6250069a17a1b19b269b40448d0720e02302be8"
 },
 "stations/national-college/": {
-"date": "2026-12-07",
-"hash": "d7cd60dae1c6234f7782ebbc41562eaeafb72610"
+"date": "2026-12-28",
+"hash": "e774ecf407413a9859c9303d3d43c43b55100e5d"
 },
 "stations/pantharapalya-nayandahalli/": {
-"date": "2026-12-07",
-"hash": "a8a83b9e464898ed269c3fb368791031deb2c484"
+"date": "2026-12-28",
+"hash": "81435ac7274f3390c7498a43bcf37c5e6566a471"
 },
 "stations/pattanagere/": {
-"date": "2026-12-07",
-"hash": "50303ceadf17d2c8e958e0e229a86f210f6da258"
+"date": "2026-12-28",
+"hash": "d3fc2c6cdd2d77470c7f49e3e015b7260d855282"
 },
 "stations/pattandur-agrahara/": {
-"date": "2026-12-07",
-"hash": "4ece542a5451242d7c1a1e201f51f95d53b82891"
+"date": "2026-12-28",
+"hash": "148e0e02cc29a40f908f967dc689896666eee576"
 },
 "stations/peenya-industry/": {
-"date": "2026-12-07",
-"hash": "2821605a40a03f1747e943684672ba9718f0441a"
+"date": "2026-12-28",
+"hash": "d761d0382970e6c2441c9688bc7b46cf630ca70f"
 },
 "stations/peenya/": {
-"date": "2026-12-07",
-"hash": "f4eaf6419136c44afc1bfc02cf43c2fa0b00424d"
+"date": "2026-12-28",
+"hash": "d3c9562591acf6d33a6abfa9e1fd0bc437e676bd"
 },
 "stations/ragigudda/": {
-"date": "2026-12-07",
-"hash": "d3958e2161674dd8dc663ddd81f6449bbb778c35"
+"date": "2026-12-28",
+"hash": "c8a51c79805c5c2e33aa4edcc9ffe52a82ccf163"
 },
 "stations/rajajinagar/": {
-"date": "2026-12-07",
-"hash": "18b678ae73711c0ebf62ecee4fe808d5d048ccb5"
+"date": "2026-12-28",
+"hash": "1edd96166999dd3c1efc29a34df2ecf16a69c15b"
 },
 "stations/rajarajeshwari-nagar/": {
-"date": "2026-12-07",
-"hash": "1e497c5e374433a8d634e85fb4b0ca86f935aad0"
+"date": "2026-12-28",
+"hash": "87cd5aa5a587532b28a940625dd1a4f5b438773e"
 },
 "stations/rashtreeya-vidyalaya-road/": {
-"date": "2026-12-07",
-"hash": "07ad6b7351d460a8e7a79e164951996c96e0c358"
+"date": "2026-12-28",
+"hash": "bda9845ef84e74bd74ae054903dfc7dabe17c418"
 },
 "stations/s-g-palya-suddagunte-palya/": {
-"date": "2026-12-07",
-"hash": "47af96209821db99d55e5db546c7bd04a176529b"
+"date": "2026-12-28",
+"hash": "ae63b8db85156ef489ce6b93e4e4b0a593478634"
 },
 "stations/sandal-soap-factory/": {
-"date": "2026-12-07",
-"hash": "32bc70c1c3d39c93d71489bc945a4c8dfdf20771"
+"date": "2026-12-28",
+"hash": "b1e1cf28d214f65e8cc9c29195a60ecc59926b14"
 },
 "stations/seetharampalya/": {
-"date": "2026-12-07",
-"hash": "ed7b13405fcaf5a57b3792f8efc33f3c94f73eb7"
+"date": "2026-12-28",
+"hash": "15ee4fd62dab09a0c3e910f2189f26c0667c2137"
 },
 "stations/silk-institute/": {
-"date": "2026-12-07",
-"hash": "441d1ea692efec0b23d5f767244bb24c2de5346a"
+"date": "2026-12-28",
+"hash": "2e821c8a90d1a14037ac3504c9f08084dedd322a"
 },
 "stations/singasandra/": {
-"date": "2026-12-07",
-"hash": "db1ad57b7ddc2013be79fce4b965cbedf9d54f4f"
+"date": "2026-12-28",
+"hash": "e1294581fde15f2cc58a465c5d7994a6fd728117"
 },
 "stations/singayyanapalya/": {
-"date": "2026-12-07",
-"hash": "63733b62e75ad356f3fee0eb12f370152e1dbe37"
+"date": "2026-12-28",
+"hash": "a12708a062af60ed4ddc1041e28b98e47d73ab99"
 },
 "stations/sir-m-visvesvaraya-stn-central-college/": {
-"date": "2026-12-07",
-"hash": "6e5b76a9a10a2662794708599d03e9e7eaa2479b"
+"date": "2026-12-28",
+"hash": "16fd24ca1eabcb95866a129b3b1a9f6997396e42"
 },
 "stations/south-end-circle/": {
-"date": "2026-12-07",
-"hash": "0062bc6c35169434f42e46ca14e66ec02a170e3e"
+"date": "2026-12-28",
+"hash": "985c9ff6968faa4efbb857e32531f5fac96bbdc5"
 },
 "stations/sri-balagangadharanatha-swamiji-station-hosahalli/": {
-"date": "2026-12-07",
-"hash": "03187be74f4638c66c69eb77d5bd6f8bf26a228f"
+"date": "2026-12-28",
+"hash": "3235d67f7137f876dbeed2a87d8244d04cf7cf0b"
 },
 "stations/sri-sathya-sai-hospital/": {
-"date": "2026-12-07",
-"hash": "8eacd7da92222cffa54c76c101a4c1ca6dd7beb8"
+"date": "2026-12-28",
+"hash": "9da2ded639cc2f3f2936030051af22a93c226af0"
 },
 "stations/srirampura/": {
-"date": "2026-12-07",
-"hash": "c452865d10373a3c8276f9b71b4dc0ea6623bbcf"
+"date": "2026-12-28",
+"hash": "b394e7856850d2f14c04c34c7b0639ff81d57d15"
 },
 "stations/swami-vivekananda-road/": {
-"date": "2026-12-07",
-"hash": "82dd2008a3608977ba4a9e914e014dea80e04204"
+"date": "2026-12-28",
+"hash": "3b76a4edea4ac0e15936bcecd933d8aa10b262a9"
 },
 "stations/thalaghattapura/": {
-"date": "2026-12-07",
-"hash": "750cb2c7b188fe584fb6e2a1c38edb2b4b66bf5b"
+"date": "2026-12-28",
+"hash": "94ae8e97066a9c91c19ba6155e1ac5c7609c9880"
 },
 "stations/trinity/": {
-"date": "2026-12-07",
-"hash": "7062c0a526afd0886c5fccf7462b375c602b994c"
+"date": "2026-12-28",
+"hash": "1cb920e737ec177baad022c9bbdf890689036aa6"
 },
 "stations/vajarahalli/": {
-"date": "2026-12-07",
-"hash": "2d5280a5c802aa7e0a74e3bb7c500e13e2f91862"
+"date": "2026-12-28",
+"hash": "bfe2354d1d93565ba96aed2a6e06dc45a0d0530b"
 },
 "stations/vijayanagar/": {
-"date": "2026-12-07",
-"hash": "1e2cbb758cc8505d191c8695629ce3db63a7c39d"
+"date": "2026-12-28",
+"hash": "2500ec0bbbbad23d78f0f7074b868e85416c67ef"
 },
 "stations/whitefield-kadugodi/": {
-"date": "2026-12-07",
-"hash": "c08adb8b8d142345c184973e2a963cd2a88b6fa5"
+"date": "2026-12-28",
+"hash": "2c50a03da30d586ed388baa0e88e1b61880b8b64"
 },
 "stations/yelachenahalli/": {
-"date": "2026-12-07",
-"hash": "5bb0fa1582406c5f13d63062ea622ab2b53532c8"
+"date": "2026-12-28",
+"hash": "52b344240fbb577db0b3e5f2528ed16c0c450cc7"
 },
 "stations/yeshwantpur/": {
-"date": "2026-12-07",
-"hash": "00baaf116478d7b5a7c2dbb86ac65cb7aa953754"
+"date": "2026-12-28",
+"hash": "4c80210089fb89258e4fc055b502c6701c505b16"
 },
 "tickets/": {
-"date": "2026-12-07",
-"hash": "7999e0295c3ee0f2c4792787ad201a16ded17345"
+"date": "2026-12-28",
+"hash": "23a73336b25b9a743c9d4501d1a176cb0d7faf9f"
 },
 "timings/": {
-"date": "2026-12-07",
-"hash": "378ada406257b99e1c9d2e3619ba7a87cb451e13"
+"date": "2026-12-28",
+"hash": "24f84720d7005fadb73c3209a90ace7de7793715"
 }
 }

@@ -560,7 +560,8 @@
        the visitor allowed personalised ads. The unit takes the slot's width and a fixed height (Google's
        "expandable width, fixed height" code), so more ad sizes can bid. Unfilled, blocked or failed slots
        collapse quietly.
-     A slot already on screen, or scrolled past, stays empty for that page view. One ad_slot_status per slot. */
+     A slot already on screen, or scrolled past, waits: it fills the next time it's approached from above
+     (a jump past it, Back to a scrolled page). One ad_slot_status per slot. */
   (function () {
     var slots = $$(".ad[data-ad]");
     var cfg = A.ads, mode = A.adsLive ? "live" : cfg.m === "placeholder" || cfg.m === "live" ? "placeholder" : "";
@@ -595,7 +596,8 @@
       if (window.__pmgAds) return;
       window.__pmgAds = 1;
       var q = window.adsbygoogle = window.adsbygoogle || [];
-      if (!(A.consent() || {}).p) q.requestNonPersonalizedAds = 1;
+      var c = A.consent(); // an answer decides; unanswered follows ads.json personalised_default (cfg.pd)
+      if (c ? !c.p : !cfg.pd) q.requestNonPersonalizedAds = 1;
       var s = d.createElement("script");
       s.async = true; s.crossOrigin = "anonymous";
       s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(cfg.c);
@@ -621,9 +623,8 @@
       try { window.adsbygoogle.push({}); } catch (e) { done("error"); }
     };
     var go = function (el) {
-      if (el.pmgGo) return;
+      if (el.pmgGo || !below(el)) return; // reserving space now would move what's on screen: wait for the next approach
       el.pmgGo = 1;
-      if (!below(el)) return; // reserving space now would move what's on screen
       if (mode === "live") { load(); if (failed) { report(el, "blocked"); return; } }
       el.classList.add("on");
       vio.observe(el);
@@ -633,8 +634,9 @@
       var io = new IntersectionObserver(function (es) {
         es.forEach(function (e) {
           if (!e.isIntersecting) return;
-          io.unobserve(e.target);
-          slots.forEach(function (el) { if (anchor(el) === e.target) go(el); });
+          var mine = slots.filter(function (el) { return anchor(el) === e.target; });
+          mine.forEach(go);
+          if (mine.every(function (el) { return el.pmgGo; })) io.unobserve(e.target);
         });
       }, { rootMargin: "0px 0px 100% 0px" });
       slots.forEach(function (el) { io.observe(anchor(el)); });
@@ -1039,6 +1041,28 @@
     } else if ("requestIdleCallback" in window) requestIdleCallback(function () { loadNet().catch(function () {}); });
   }
   function stUrl(id) { return ROOT + LP + "stations/" + NET.st[id].slug + "/"; }
+  /* Nearest open station: the phone's position is compared with station coordinates here and never leaves the page. */
+  $$("[data-nearest]").forEach(function (b) {
+    if (!navigator.geolocation) return;
+    b.hidden = false;
+    var fail = function () { b.disabled = false; b.textContent = b.getAttribute("data-nearest-error"); };
+    b.addEventListener("click", function () {
+      b.disabled = true;
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        loadNet().then(function () {
+          var la = pos.coords.latitude, lo = pos.coords.longitude, k = Math.cos(la * Math.PI / 180), best = null, bd = Infinity;
+          Object.keys(NET.st).forEach(function (id) {
+            var s = NET.st[id];
+            if (!s.l.some(function (l) { return isOpen(l, id); })) return;
+            var dy = s.ll[0] - la, dx = (s.ll[1] - lo) * k, dd = dx * dx + dy * dy;
+            if (dd < bd) { bd = dd; best = id; }
+          });
+          // shortcut: someone far from Pune still gets the nearest station; add a distance limit if that confuses people
+          if (best) location.href = stUrl(best); else fail();
+        }, fail);
+      }, fail, { timeout: 10000, maximumAge: 60000 });
+    });
+  });
   function planUrl(a, b, abs) {
     var u = ROOT + LP + "plan/?" + (a ? "from=" + NET.st[a].slug : "") + (a && b ? "&" : "") + (b ? "to=" + NET.st[b].slug : "");
     return abs ? new URL(u, location.href).href : u;
