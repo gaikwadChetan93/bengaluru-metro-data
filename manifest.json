@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "2026.12.28.1",
-  "published": "2026-12-30",
+  "version": "2026.12.31.1",
+  "published": "2026-12-31",
   "files": {
     "metro.json": {
-      "sha256": "d64c780e1d331378b2a649b57892bf0ccc5510757c4f78b78113ddf58d58a741",
-      "bytes": 422712
+      "sha256": "e94d411dc329d56fda267080585f70a484a6df31ba05be587cdb30c288d88016",
+      "bytes": 457457
     },
     "updates.json": {
-      "sha256": "b507943fe0ab38b49dca3417a653ddf31c9593a7aed2fcc331e3b01421ffd0ea",
+      "sha256": "248d477e2490785e3334b006420a9854d04c92e7fcf72aff2310f261d01b4e54",
       "bytes": 2014
     }
   }

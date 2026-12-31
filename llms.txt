@@ -1,6 +1,6 @@
 # Bengaluru Metro Guide
 
-> An independent, unofficial guide to Namma Metro, Bengaluru's metro (not affiliated with BMRCL): routes, 88 stations on the Purple, Green, Yellow and Pink lines, fares (₹10–90 by stations travelled), first and last trains. English and Kannada. Data snapshot built on 28 December 2026. Verify fares and timings at the station.
+> An independent, unofficial guide to Namma Metro, Bengaluru's metro (not affiliated with BMRCL): routes, 88 stations on the Purple, Green, Yellow and Pink lines, fares (₹10–90 by stations travelled), first and last trains. English and Kannada. Data snapshot built on 31 December 2026. Verify fares and timings at the station.
 
 ## Pages
 

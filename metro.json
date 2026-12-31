@@ -1,9 +1,10 @@
 {
  "meta": {
-  "version": "2026.12.28.1",
+  "version": "2026.12.31.1",
   "last_verified": "2026-12-07",
-  "built": "2026-12-28",
+  "built": "2026-12-31",
   "gtfs_version": "20260817",
+  "places_snapshot": "2026-12-31T15:34:23Z",
   "food_snapshot": "2026-12-28T15:43:20Z",
   "disclaimer": "Unofficial. Not affiliated with BMRCL. Verify fares and timings at the station.",
   "disclaimer_kn": "ಅನಧಿಕೃತ. ಬಿಎಂಆರ್‌ಸಿಎಲ್‌ನೊಂದಿಗೆ ಯಾವುದೇ ಸಂಬಂಧವಿಲ್ಲ. ದರ ಮತ್ತು ಸಮಯಗಳನ್ನು ನಿಲ್ದಾಣದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
@@ -2431,7 +2432,1254 @@
  "fares": {
   "charts": {}
  },
- "places": [],
+ "places": [
+  {
+   "id": "relation/5284317",
+   "kind": "heritage",
+   "name": "Vidhana Soudha",
+   "lat": 12.9797245,
+   "lon": 77.5906379,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 154
+    },
+    {
+     "station": "cubbon_park",
+     "m": 764
+    },
+    {
+     "station": "central_college",
+     "m": 905
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ವಿಧಾನಸೌಧ",
+   "photo": {
+    "path": "photos/places/relation_5284317.webp",
+    "sha256": "82d0381ce3fb476891ad170d2892bf840a6754ba111d41d7c83e11c1324d698f",
+    "title": "Fromt elevation of Vidhan Soudha",
+    "author": "IM3847",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fromt_elevation_of_Vidhan_Soudha.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "relation/446900",
+   "kind": "heritage",
+   "name": "Attara Kacheri (High Court of Karnataka)",
+   "lat": 12.9778976,
+   "lon": 77.5926256,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 142
+    },
+    {
+     "station": "cubbon_park",
+     "m": 635
+    },
+    {
+     "station": "central_college",
+     "m": 985
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಅಠಾರ ಕಚೇರಿ (ಕರ್ನಾಟಕ ಉಚ್ಚ ನ್ಯಾಯಾಲಯ)",
+   "photo": {
+    "path": "photos/places/relation_446900.webp",
+    "sha256": "ed9808f021d67ddbef06046830152aa15caa5535e7358924791caa4ddee28a73",
+    "title": "High Court Of Karnataka In Bengaluru",
+    "author": "Vivek Urs",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:High_Court_Of_Karnataka_In_Bengaluru.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/38751028",
+   "kind": "heritage",
+   "name": "Tipu Sultan's Summer Palace",
+   "lat": 12.9594759,
+   "lon": 77.5737979,
+   "near": [
+    {
+     "station": "kr_market",
+     "m": 182
+    },
+    {
+     "station": "chickpete",
+     "m": 829
+    },
+    {
+     "station": "national_college",
+     "m": 995
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನನ ಬೇಸಿಗೆ ಅರಮನೆ",
+   "photo": {
+    "path": "photos/places/way_38751028.webp",
+    "sha256": "7871412cf0d03b34944aeb6f1ea958f3a0168f1e6e61108858af1e2e7e3fc4ec",
+    "title": "Outside Tipu Sultan's Summer Palace",
+    "author": "Acagastya",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Outside_Tipu_Sultan%27s_Summer_Palace.jpg",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "way/38751029",
+   "kind": "heritage",
+   "name": "Bangalore Fort",
+   "lat": 12.9629032,
+   "lon": 77.5757838,
+   "near": [
+    {
+     "station": "kr_market",
+     "m": 256
+    },
+    {
+     "station": "chickpete",
+     "m": 464
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಬೆಂಗಳೂರು ಕೋಟೆ",
+   "photo": {
+    "path": "photos/places/way_38751029.webp",
+    "sha256": "bbb68702aec37fe92fb665ae2d756a9e6d8310f3ccc5fe271046f95f75f8aba7",
+    "title": "Bangalore Fort DSC 6070",
+    "author": "Ranjithsiji",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bangalore_Fort_DSC_6070.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "way/208693355",
+   "kind": "heritage",
+   "name": "Mayo Hall",
+   "lat": 12.9740886,
+   "lon": 77.6107107,
+   "near": [
+    {
+     "station": "mg_road",
+     "m": 454
+    },
+    {
+     "station": "trinity",
+     "m": 694
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಮೇಯೋ ಹಾಲ್",
+   "photo": {
+    "path": "photos/places/way_208693355.webp",
+    "sha256": "0c32cae2c09dacb80e79a82b4d19628a31796acae56dee3bf25c201fac6dd9cb",
+    "title": "Mayo Hall, Bengaluru 2",
+    "author": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mayo_Hall,_Bengaluru_2.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/327551780",
+   "kind": "museum",
+   "name": "Visvesvaraya Industrial and Technological Museum",
+   "lat": 12.9752241,
+   "lon": 77.5964289,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 649
+    },
+    {
+     "station": "vidhana_soudha",
+     "m": 650
+    },
+    {
+     "station": "mg_road",
+     "m": 1123
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ವಿಶ್ವೇಶ್ವರಯ್ಯ ಕೈಗಾರಿಕಾ ಮತ್ತು ತಾಂತ್ರಿಕ ವಸ್ತುಸಂಗ್ರಹಾಲಯ",
+   "photo": {
+    "path": "photos/places/way_327551780.webp",
+    "sha256": "68b8ca38b7703165d9fa27f2168ac91d8aa2184e7fcb7a46721a718a90359f76",
+    "title": "Visvesvaraya Industrial and Technological Museum, Bangalore (2025) 02",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum,_Bangalore_(2025)_02.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/52032467",
+   "kind": "museum",
+   "name": "Government Museum",
+   "lat": 12.9748194,
+   "lon": 77.5958189,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 629
+    },
+    {
+     "station": "cubbon_park",
+     "m": 708
+    },
+    {
+     "station": "mg_road",
+     "m": 1191
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಸರ್ಕಾರಿ ವಸ್ತುಸಂಗ್ರಹಾಲಯ",
+   "photo": {
+    "path": "photos/places/way_52032467.webp",
+    "sha256": "2292694bc4dcef2cfb3697f5e3261d46b6d660f45ebcdf8bb100504167a00288",
+    "title": "Government Museum, Bengaluru, Karnataka, India",
+    "author": "N. Vivekananthamoorthy",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Government_Museum,_Bengaluru,_Karnataka,_India.jpg",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "id": "way/1156298790",
+   "kind": "museum",
+   "name": "Venkatappa Art Gallery",
+   "lat": 12.9743295,
+   "lon": 77.5952344,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 626
+    },
+    {
+     "station": "cubbon_park",
+     "m": 779
+    },
+    {
+     "station": "central_college",
+     "m": 1194
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ವೆಂಕಟಪ್ಪ ಕಲಾ ಗ್ಯಾಲರಿ",
+   "photo": {
+    "path": "photos/places/way_1156298790.webp",
+    "sha256": "5e405ad743b9953adb81d74350d8ecd09c807b25aaa603ab910391dfbc2aaf6e",
+    "title": "Venkatappa Art Gallery, Bengaluru (2026) 05",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Venkatappa_Art_Gallery,_Bengaluru_(2026)_05.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/1124083558",
+   "kind": "museum",
+   "name": "Museum of Art & Photography (MAP)",
+   "lat": 12.974527,
+   "lon": 77.5968523,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 719
+    },
+    {
+     "station": "vidhana_soudha",
+     "m": 734
+    },
+    {
+     "station": "mg_road",
+     "m": 1083
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಮ್ಯೂಸಿಯಂ ಆಫ್ ಆರ್ಟ್ ಅಂಡ್ ಫೋಟೋಗ್ರಫಿ (ಮ್ಯಾಪ್)",
+   "photo": {
+    "path": "photos/places/way_1124083558.webp",
+    "sha256": "3b81c0d186fac0e1166484a48beb169e0750c9fd0ad60c6bdd27c757ad17897b",
+    "title": "Museum of Art and Photography, Bangalore (2025) 109",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Art_and_Photography,_Bangalore_(2025)_109.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/38871248",
+   "kind": "museum",
+   "name": "Jawaharlal Nehru Planetarium",
+   "lat": 12.9845695,
+   "lon": 77.5901037,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 669
+    },
+    {
+     "station": "cubbon_park",
+     "m": 903
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಜವಾಹರಲಾಲ್ ನೆಹರು ತಾರಾಲಯ",
+   "photo": {
+    "path": "photos/places/way_38871248.webp",
+    "sha256": "0afb6c4fabdfa2e903c6802da26fe95fdc8ed22b8553516455f5ef7c8f798091",
+    "title": "Jawaharlal Nehru Planetarium, Bangalore 02",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Planetarium,_Bangalore_02.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/327534040",
+   "kind": "museum",
+   "name": "Rangoli Metro Art Center",
+   "lat": 12.9762684,
+   "lon": 77.6040562,
+   "near": [
+    {
+     "station": "mg_road",
+     "m": 308
+    },
+    {
+     "station": "cubbon_park",
+     "m": 875
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ರಂಗೋಲಿ ಮೆಟ್ರೋ ಕಲಾ ಕೇಂದ್ರ",
+   "photo": {
+    "path": "photos/places/way_327534040.webp",
+    "sha256": "e6a404cb6529c46f81760cd5412736e806fb2365e9b9742f7b333251b5a7a79c",
+    "title": "Rangoli-Metro Art Center (2025) 01",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rangoli-Metro_Art_Center_(2025)_01.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "node/11086634348",
+   "kind": "museum",
+   "name": "Karnataka Chitrakala Parishath",
+   "lat": 12.989044,
+   "lon": 77.5806803,
+   "near": [
+    {
+     "station": "sampige_road",
+     "m": 1090
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕರ್ನಾಟಕ ಚಿತ್ರಕಲಾ ಪರಿಷತ್ತು"
+  },
+  {
+   "id": "way/29459362",
+   "kind": "temple",
+   "name": "ISKCON Temple, Rajajinagar",
+   "lat": 13.01008,
+   "lon": 77.5511324,
+   "near": [
+    {
+     "station": "mahalakshmi",
+     "m": 339
+    },
+    {
+     "station": "sandal_soap_factory",
+     "m": 595
+    },
+    {
+     "station": "rajajinagar",
+     "m": 1074
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಇಸ್ಕಾನ್ ದೇವಾಲಯ, ರಾಜಾಜಿನಗರ",
+   "photo": {
+    "path": "photos/places/way_29459362.webp",
+    "sha256": "7a2a5c1e876826555ff2375479371c30ff7650b3ccd9ee614ddbd7f83dc48289",
+    "title": "ISKCON Bangalore Temple",
+    "author": "Svpdasa",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ISKCON_Bangalore_Temple.jpg",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  {
+   "id": "node/7281512285",
+   "kind": "temple",
+   "name": "Bull Temple (Dodda Basavana Gudi)",
+   "lat": 12.9417567,
+   "lon": 77.5687277,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 1114
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ದೊಡ್ಡ ಬಸವನ ಗುಡಿ"
+  },
+  {
+   "id": "way/299877335",
+   "kind": "temple",
+   "name": "Dodda Ganesha Temple",
+   "lat": 12.942878,
+   "lon": 77.5682145,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 1037
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ದೊಡ್ಡ ಗಣೇಶ ಗುಡಿ"
+  },
+  {
+   "id": "way/1307949932",
+   "kind": "temple",
+   "name": "Gavi Gangadhareshwara Temple",
+   "lat": 12.9482335,
+   "lon": 77.5630041,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 1186
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಗವಿ ಗಂಗಾಧರೇಶ್ವರ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/way_1307949932.webp",
+    "sha256": "b4a34d2970cb06f1aa53e97a70e76f4760fe6221e1e021d923906911f2a8bced",
+    "title": "Gavi Gangadhareshwara temple, Bengaluru",
+    "author": "Dineshkannambadi",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gavi_Gangadhareshwara_temple,_Bengaluru.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/118411727",
+   "kind": "temple",
+   "name": "Banashankari Temple",
+   "lat": 12.9158758,
+   "lon": 77.573059,
+   "near": [
+    {
+     "station": "banashankari",
+     "m": 93
+    },
+    {
+     "station": "jp_nagar",
+     "m": 934
+    },
+    {
+     "station": "rv_road",
+     "m": 1001
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಬನಶಂಕರಿ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/way_118411727.webp",
+    "sha256": "80de389ca8d36fd50937e0adb9a547fa743e926003016551ae0fd28dbec1ae69",
+    "title": "Sri Banashankari Temple, Bengaluru (2024) 05",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sri_Banashankari_Temple,_Bengaluru_(2024)_05.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "node/362539259",
+   "kind": "temple",
+   "name": "Ragigudda Anjaneya Temple",
+   "lat": 12.9141893,
+   "lon": 77.5933299,
+   "near": [
+    {
+     "station": "ragigudda",
+     "m": 633
+    },
+    {
+     "station": "jayadeva_hospital",
+     "m": 773
+    },
+    {
+     "station": "jp_nagar_4th_phase",
+     "m": 891
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ರಾಗಿಗುಡ್ಡ ಆಂಜನೇಯ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/node_362539259.webp",
+    "sha256": "144cb9cd185ab44fb4f931f05d14be9a84713f654af0c9b346bb3a04fa3d9044",
+    "title": "Ragigudda",
+    "author": "Soumendra Kumar Sahoo",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ragigudda.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/169709282",
+   "kind": "temple",
+   "name": "Halasuru Someshwara Temple",
+   "lat": 12.9756053,
+   "lon": 77.6239019,
+   "near": [
+    {
+     "station": "halasuru",
+     "m": 318
+    },
+    {
+     "station": "trinity",
+     "m": 799
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಹಲಸೂರು ಸೋಮೇಶ್ವರ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/way_169709282.webp",
+    "sha256": "5dbeaad2303beaa6ae11e0c18ca9e54853baed9fbff599c0e4ab7a0869bcba8b",
+    "title": "Gopura of Someshwara temple (16th century) in Bengaluru",
+    "author": "Dineshkannambadi",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gopura_of_Someshwara_temple_(16th_century)_in_Bengaluru.JPG",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "way/347446474",
+   "kind": "temple",
+   "name": "Kote Venkataramana Temple",
+   "lat": 12.9595821,
+   "lon": 77.5741211,
+   "near": [
+    {
+     "station": "kr_market",
+     "m": 156
+    },
+    {
+     "station": "chickpete",
+     "m": 815
+    },
+    {
+     "station": "national_college",
+     "m": 1008
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕೋಟೆ ವೆಂಕಟರಮಣ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/way_347446474.webp",
+    "sha256": "8291dc3f01b4a047ff1f1b2d99da2819cf056f03318259fcf47c0913e6eb8498",
+    "title": "Dravidian style shikhara (superstructure) over shrines in the Kote Venkataramana Swami, Bangalore",
+    "author": "Dineshkannambadi",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dravidian_style_shikhara_(superstructure)_over_shrines_in_the_Kote_Venkataramana_Swami,_Bangalore.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/161984944",
+   "kind": "temple",
+   "name": "Dharmaraya Swamy Temple",
+   "lat": 12.9654647,
+   "lon": 77.5833621,
+   "near": [
+    {
+     "station": "chickpete",
+     "m": 968
+    },
+    {
+     "station": "central_college",
+     "m": 1011
+    },
+    {
+     "station": "kr_market",
+     "m": 1072
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಧರ್ಮರಾಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ",
+   "photo": {
+    "path": "photos/places/way_161984944.webp",
+    "sha256": "7c1434cb16d77dab5414e41b7bf86fb04937a425586fe632c8f54498a880e171",
+    "title": "Dharmaraya Swamy Temple Bengaluru 01",
+    "author": "Pavanaja",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dharmaraya_Swamy_Temple_Bengaluru_01.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/1160675960",
+   "kind": "temple",
+   "name": "Prasanna Veeranjaneya Temple, Mahalakshmi Layout",
+   "lat": 13.0089812,
+   "lon": 77.5466473,
+   "near": [
+    {
+     "station": "mahalakshmi",
+     "m": 256
+    },
+    {
+     "station": "rajajinagar",
+     "m": 995
+    },
+    {
+     "station": "sandal_soap_factory",
+     "m": 1015
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಪ್ರಸನ್ನ ವೀರಾಂಜನೇಯ ದೇವಸ್ಥಾನ, ಮಹಾಲಕ್ಷ್ಮಿ ಬಡಾವಣೆ"
+  },
+  {
+   "id": "way/38773816",
+   "kind": "temple",
+   "name": "St. Mark's Cathedral",
+   "lat": 12.97604,
+   "lon": 77.6003892,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 626
+    },
+    {
+     "station": "mg_road",
+     "m": 696
+    },
+    {
+     "station": "vidhana_soudha",
+     "m": 994
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಸೇಂಟ್ ಮಾರ್ಕ್ಸ್ ಕ್ಯಾಥೆಡ್ರಲ್",
+   "photo": {
+    "path": "photos/places/way_38773816.webp",
+    "sha256": "90a8768a5cda156c9535f3a6fd5eace1e7360c6c21b6c5dcacbbf90c80e5b6bb",
+    "title": "St. Mark's Cathedral, Bangalore",
+    "author": "Kanad Sanyal",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Mark%27s_Cathedral,_Bangalore.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/400483216",
+   "kind": "temple",
+   "name": "St. Mary's Basilica",
+   "lat": 12.9843987,
+   "lon": 77.6042721,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 821
+    },
+    {
+     "station": "mg_road",
+     "m": 1024
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಸೇಂಟ್ ಮೇರಿಸ್ ಬೆಸಿಲಿಕಾ",
+   "photo": {
+    "path": "photos/places/way_400483216.webp",
+    "sha256": "4d7303ba0245e16d05892e6f2ed119e8c4cb3574d77976605214a2f36742aa32",
+    "title": "St. Marys Basilica Bangalore2",
+    "author": "Johnchacks",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Marys_Basilica_Bangalore2.jpg",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  {
+   "id": "way/133881869",
+   "kind": "temple",
+   "name": "Holy Trinity Church",
+   "lat": 12.9720575,
+   "lon": 77.6205351,
+   "near": [
+    {
+     "station": "trinity",
+     "m": 396
+    },
+    {
+     "station": "halasuru",
+     "m": 830
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಹೋಲಿ ಟ್ರಿನಿಟಿ ಚರ್ಚ್"
+  },
+  {
+   "id": "way/370390346",
+   "kind": "temple",
+   "name": "St. Andrew's Church",
+   "lat": 12.9795047,
+   "lon": 77.6042904,
+   "near": [
+    {
+     "station": "mg_road",
+     "m": 519
+    },
+    {
+     "station": "cubbon_park",
+     "m": 746
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಸೇಂಟ್ ಆಂಡ್ರ್ಯೂಸ್ ಚರ್ಚ್",
+   "photo": {
+    "path": "photos/places/way_370390346.webp",
+    "sha256": "24c7efac5f891fb8346af6aff4c94958b8fd5a7393b51681df74d0842654e5e3",
+    "title": "St Andrews Presbyterian Church Bangalore",
+    "author": "MilaJac",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Andrews_Presbyterian_Church_Bangalore.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/131487436",
+   "kind": "temple",
+   "name": "Jamia Masjid, City Market",
+   "lat": 12.9640238,
+   "lon": 77.5785718,
+   "near": [
+    {
+     "station": "chickpete",
+     "m": 540
+    },
+    {
+     "station": "kr_market",
+     "m": 550
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಜಾಮಿಯಾ ಮಸೀದಿ, ಸಿಟಿ ಮಾರುಕಟ್ಟೆ"
+  },
+  {
+   "id": "way/389341678",
+   "kind": "temple",
+   "name": "Sri Guru Singh Sabha Gurudwara, Halasuru",
+   "lat": 12.9762462,
+   "lon": 77.6206136,
+   "near": [
+    {
+     "station": "trinity",
+     "m": 529
+    },
+    {
+     "station": "halasuru",
+     "m": 659
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಶ್ರೀ ಗುರು ಸಿಂಗ್ ಸಭಾ ಗುರುದ್ವಾರ, ಹಲಸೂರು",
+   "photo": {
+    "path": "photos/places/way_389341678.webp",
+    "sha256": "524d51076e20b1c796403edd95ae651648136c0f55d3f5691d63eded7a287012",
+    "title": "Gurudwara in Bangalore.",
+    "author": "Nvvchar",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gurudwara_in_Bangalore..jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "way/22895320",
+   "kind": "park",
+   "name": "Cubbon Park",
+   "lat": 12.9741742,
+   "lon": 77.5934146,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 543
+    },
+    {
+     "station": "cubbon_park",
+     "m": 878
+    },
+    {
+     "station": "central_college",
+     "m": 997
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕಬ್ಬನ್ ಉದ್ಯಾನ",
+   "photo": {
+    "path": "photos/places/way_22895320.webp",
+    "sha256": "5f121e937ba96ac73abd28a4c0cd8a2b5300188151a039c4bc0d74d89a0ffde0",
+    "title": "Sheshadri Iyer Memorial Hall (STATE CENTRAL LIBRARY)",
+    "author": "Srinu.rn3",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sheshadri_Iyer_Memorial_Hall_(STATE_CENTRAL_LIBRARY).jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/15802464",
+   "kind": "park",
+   "name": "Lalbagh Botanical Garden",
+   "lat": 12.9488929,
+   "lon": 77.5866794,
+   "near": [
+    {
+     "station": "lalbagh",
+     "m": 768
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಲಾಲ್‌ಬಾಗ್ ಸಸ್ಯೋದ್ಯಾನ",
+   "photo": {
+    "path": "photos/places/way_15802464.webp",
+    "sha256": "f61ccb2ae001bbe4f30bee492bc5a08977668657b599a772bee5caa5fe72c0ae",
+    "title": "Bonsai Park in Lalbagh Glass House renovation",
+    "author": "Batthini Vinay Kumar Goud",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bonsai_Park_in_Lalbagh_Glass_House_renovation.jpg",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "way/36884560",
+   "kind": "park",
+   "name": "Freedom Park",
+   "lat": 12.9774067,
+   "lon": 77.5819036,
+   "near": [
+    {
+     "station": "central_college",
+     "m": 407
+    },
+    {
+     "station": "majestic",
+     "m": 996
+    },
+    {
+     "station": "vidhana_soudha",
+     "m": 1065
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಸ್ವಾತಂತ್ರ್ಯ ಉದ್ಯಾನವನ",
+   "photo": {
+    "path": "photos/places/way_36884560.webp",
+    "sha256": "2130927407db8cf1678a8971708f0b8582b1ee169dad62dd667ca56abadaf7ff",
+    "title": "Freedom Park Entrance",
+    "author": "Diham",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Freedom_Park_Entrance.jpeg",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  {
+   "id": "relation/1857615",
+   "kind": "park",
+   "name": "Ulsoor (Halasuru) Lake",
+   "lat": 12.9824723,
+   "lon": 77.6193014,
+   "near": [
+    {
+     "station": "halasuru",
+     "m": 1040
+    },
+    {
+     "station": "trinity",
+     "m": 1080
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಹಲಸೂರು ಕೆರೆ",
+   "photo": {
+    "path": "photos/places/relation_1857615.webp",
+    "sha256": "6ef6d150208a06970c88406751fd85766f73305ff6a418e9dc07cc5c794b0ddb",
+    "title": "Ulsoor Lake (6136776259)",
+    "author": "Ashwin Kumar from Bangalore, India",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ulsoor_Lake_(6136776259).jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  },
+  {
+   "id": "way/299877333",
+   "kind": "park",
+   "name": "Bugle Rock Park",
+   "lat": 12.9421433,
+   "lon": 77.5692538,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 1049
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕಹಳೆಬಂಡೆ ಉದ್ಯಾನವನ",
+   "photo": {
+    "path": "photos/places/way_299877333.webp",
+    "sha256": "feaecf366ac9d3ceb333461e87f8448ca05dc30158e5856a84adad7a6251409e",
+    "title": "Bugle Rock Kahale",
+    "author": "Sarvagnya",
+    "license": "CC BY 2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bugle_Rock_Kahale.jpg",
+    "license_url": "https://creativecommons.org/licenses/by/2.5"
+   }
+  },
+  {
+   "id": "way/15802611",
+   "kind": "park",
+   "name": "Krishna Rao Park",
+   "lat": 12.9421447,
+   "lon": 77.5753387,
+   "near": [
+    {
+     "station": "south_end_circle",
+     "m": 669
+    },
+    {
+     "station": "lalbagh",
+     "m": 703
+    },
+    {
+     "station": "national_college",
+     "m": 949
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕೃಷ್ಣರಾವ್ ಉದ್ಯಾನವನ"
+  },
+  {
+   "id": "relation/9362927",
+   "kind": "park",
+   "name": "Yediyur Lake",
+   "lat": 12.9336198,
+   "lon": 77.5766852,
+   "near": [
+    {
+     "station": "jayanagar",
+     "m": 592
+    },
+    {
+     "station": "south_end_circle",
+     "m": 632
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಯಡಿಯೂರು ಕೆರೆ"
+  },
+  {
+   "id": "way/1156196453",
+   "kind": "park",
+   "name": "Kadugodi Tree Park",
+   "lat": 12.9872159,
+   "lon": 77.7460902,
+   "near": [
+    {
+     "station": "kadugodi_tree_park",
+     "m": 201
+    },
+    {
+     "station": "hopefarm_channasandra",
+     "m": 835
+    },
+    {
+     "station": "pattandur_agrahara",
+     "m": 903
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕಾಡುಗೋಡಿ ಟ್ರೀ ಪಾರ್ಕ್"
+  },
+  {
+   "id": "way/28126916",
+   "kind": "stadium",
+   "name": "M. Chinnaswamy Stadium",
+   "lat": 12.9788293,
+   "lon": 77.5995257,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 318
+    },
+    {
+     "station": "vidhana_soudha",
+     "m": 855
+    },
+    {
+     "station": "mg_road",
+     "m": 869
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಎಂ. ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣ",
+   "photo": {
+    "path": "photos/places/way_28126916.webp",
+    "sha256": "27722169bc3bfaf29b0696d32a5df35a706e38a6f67f982b8a59e949cf48a2ec",
+    "title": "Chinnaswamy Stadium during India vs New Zealand Test Match,October 2024 2",
+    "author": "Raghavan2010",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "way/23029712",
+   "kind": "stadium",
+   "name": "Sree Kanteerava Stadium",
+   "lat": 12.9694534,
+   "lon": 77.5927,
+   "near": [
+    {
+     "station": "vidhana_soudha",
+     "m": 1039
+    },
+    {
+     "station": "central_college",
+     "m": 1078
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಶ್ರೀ ಕಂಠೀರವ ಕ್ರೀಡಾಂಗಣ",
+   "photo": {
+    "path": "photos/places/way_23029712.webp",
+    "sha256": "087ce8f0161a0e2c93b24cb8e44afb2356b20448444e9a2cfc26713e68822902",
+    "title": "Bengaluru FC vs NorthEast United on 22 February 2026",
+    "author": "Footy2000",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bengaluru_FC_vs_NorthEast_United_on_22_February_2026.jpg",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "id": "way/28448286",
+   "kind": "stadium",
+   "name": "Bangalore Football Stadium",
+   "lat": 12.9688803,
+   "lon": 77.6115897,
+   "near": [
+    {
+     "station": "trinity",
+     "m": 747
+    },
+    {
+     "station": "mg_road",
+     "m": 904
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಬೆಂಗಳೂರು ಫುಟ್‌ಬಾಲ್ ಕ್ರೀಡಾಂಗಣ",
+   "photo": {
+    "path": "photos/places/way_28448286.webp",
+    "sha256": "d5bf09b1e254183d202ac69fa287b7b09d7e1c3facffbd8738fb91a02e166cc8",
+    "title": "BFS on a matchday May 2023",
+    "author": "Aakachi",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BFS_on_a_matchday_May_2023.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/148016869",
+   "kind": "theatre",
+   "name": "Ravindra Kalakshetra",
+   "lat": 12.9622512,
+   "lon": 77.5851078,
+   "near": [
+    {
+     "station": "kr_market",
+     "m": 1142
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ರವೀಂದ್ರ ಕಲಾಕ್ಷೇತ್ರ",
+   "photo": {
+    "path": "photos/places/way_148016869.webp",
+    "sha256": "a50c571c35228ce4bf032745519ce94ecd5ac1e306ea49c7d102e61107a8e8f7",
+    "title": "Ravindra Kalakshetra",
+    "author": "Hari Prasad Nadig",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ravindra_Kalakshetra.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  },
+  {
+   "id": "node/1732931230",
+   "kind": "theatre",
+   "name": "Ranga Shankara",
+   "lat": 12.9116079,
+   "lon": 77.58708,
+   "near": [
+    {
+     "station": "ragigudda",
+     "m": 623
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ರಂಗ ಶಂಕರ",
+   "photo": {
+    "path": "photos/places/node_1732931230.webp",
+    "sha256": "4d40c826ac7ad06231fab28e90c03d7bf7e105799ed29812c41b0b265cec4869",
+    "title": "Ranga Shankara, Bangalore (2024) 22",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ranga_Shankara,_Bangalore_(2024)_22.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "node/1791587673",
+   "kind": "theatre",
+   "name": "Gayana Samaja",
+   "lat": 12.9554779,
+   "lon": 77.5733626,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 552
+    },
+    {
+     "station": "kr_market",
+     "m": 617
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಗಾಯನ ಸಮಾಜ"
+  },
+  {
+   "id": "way/23494413",
+   "kind": "market",
+   "name": "KR Market (City Market)",
+   "lat": 12.9657069,
+   "lon": 77.5762654,
+   "near": [
+    {
+     "station": "chickpete",
+     "m": 228
+    },
+    {
+     "station": "kr_market",
+     "m": 564
+    },
+    {
+     "station": "majestic",
+     "m": 1171
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕೃಷ್ಣರಾಜೇಂದ್ರ ಮಾರುಕಟ್ಟೆ (ಸಿಟಿ ಮಾರುಕಟ್ಟೆ)",
+   "photo": {
+    "path": "photos/places/way_23494413.webp",
+    "sha256": "0ae59065f0983f4cd1c6a810cf2ad4ef1027a5828ed6217a9dc0463490ca2c8c",
+    "title": "KR Market Pit 1",
+    "author": "Fi11222",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:KR_Market_Pit_1.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/36913441",
+   "kind": "market",
+   "name": "Russell Market",
+   "lat": 12.9850548,
+   "lon": 77.6058687,
+   "near": [
+    {
+     "station": "cubbon_park",
+     "m": 1008
+    },
+    {
+     "station": "mg_road",
+     "m": 1064
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ರಸೆಲ್ ಮಾರುಕಟ್ಟೆ",
+   "photo": {
+    "path": "photos/places/way_36913441.webp",
+    "sha256": "7199be88802ed4e9045790b48bf0f1fa4becab99ff828078e2ffd7f67547c29d",
+    "title": "Russell Market",
+    "author": "Thejeshgn",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Russell_Market.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "node/10293686956",
+   "kind": "market",
+   "name": "Gandhi Bazaar",
+   "lat": 12.9457868,
+   "lon": 77.5706743,
+   "near": [
+    {
+     "station": "national_college",
+     "m": 620
+    },
+    {
+     "station": "lalbagh",
+     "m": 1016
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಗಾಂಧಿ ಬಜಾರ್",
+   "photo": {
+    "path": "photos/places/node_10293686956.webp",
+    "sha256": "a806668f64f6516a27a8725802184e79e969a3097bea59c36672773795163c10",
+    "title": "Gandhi Bazaar Circle",
+    "author": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gandhi_Bazaar_Circle.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "way/46703732",
+   "kind": "market",
+   "name": "Commercial Street",
+   "lat": 12.9825935,
+   "lon": 77.6083324,
+   "near": [
+    {
+     "station": "mg_road",
+     "m": 803
+    },
+    {
+     "station": "cubbon_park",
+     "m": 1180
+    }
+   ],
+   "source": "osm_places",
+   "name_kn": "ಕಮರ್ಷಿಯಲ್ ಸ್ಟ್ರೀಟ್",
+   "photo": {
+    "path": "photos/places/way_46703732.webp",
+    "sha256": "5665d5459e3b3433a7e1bee0cdc1c4ac3f8b2a459fc27e01e9dc3235fef03794",
+    "title": "Commercial Street - Bangalore (24047126747)",
+    "author": "oatsy40",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Commercial_Street_-_Bangalore_(24047126747).jpg",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+   }
+  }
+ ],
  "food": [
   {
    "id": "node/10032901881",
@@ -24211,24 +25459,40 @@
    "kind": "secondary",
    "read_on": "2026-12-01"
   },
+  "osm_places": {
+   "title": "OpenStreetMap: places near metro stations, chosen by Bengaluru Metro Guide (© OpenStreetMap contributors, ODbL)",
+   "url": "https://www.openstreetmap.org/copyright",
+   "kind": "secondary",
+   "read_on": "2026-12-31",
+   "label": "OpenStreetMap"
+  },
   "osm_food": {
    "title": "OpenStreetMap: restaurants, cafés and food shops near metro stations (© OpenStreetMap contributors, ODbL)",
    "url": "https://www.openstreetmap.org/copyright",
    "kind": "secondary",
    "read_on": "2026-12-28",
    "label": "OpenStreetMap"
+  },
+  "commons_photos": {
+   "title": "Wikimedia Commons: photos of places to visit, each credited to its author under its licence",
+   "url": "https://commons.wikimedia.org/",
+   "kind": "secondary",
+   "label": "Wikimedia Commons",
+   "read_on": "2026-12-31"
   }
  },
  "open_issues": [
   "Kannada station names come from OpenStreetMap through an unofficial feed and haven't been checked against the station signs yet.",
   "Pink Line fares are worked out from BMRCL's rule of charging by stations travelled; news reports confirm only ₹30 between Kalena Agrahara and S.G. Palya.",
   "Purple, Green and Yellow line timings come from BMRCL's timetables as transcribed in an unofficial feed (August 2026); frequencies are averages, and not every short-loop train is listed.",
-  "Station entrances, lifts, parking and nearby places aren't in the data yet."
+  "Station entrances, lifts and parking aren't in the data yet.",
+  "Kannada names of places to visit come from OpenStreetMap or were written for this guide, and haven't been checked by a native speaker yet."
  ],
  "open_issues_kn": [
   "ಕನ್ನಡ ನಿಲ್ದಾಣದ ಹೆಸರುಗಳು ಅನಧಿಕೃತ ಫೀಡ್ ಮೂಲಕ ಓಪನ್‌ಸ್ಟ್ರೀಟ್‌ಮ್ಯಾಪ್‌ನಿಂದ ಬಂದಿವೆ; ನಿಲ್ದಾಣದ ಫಲಕಗಳೊಂದಿಗೆ ಇನ್ನೂ ಹೋಲಿಸಿ ನೋಡಿಲ್ಲ.",
   "ಗುಲಾಬಿ ಮಾರ್ಗದ ದರಗಳನ್ನು ಪ್ರಯಾಣಿಸಿದ ನಿಲ್ದಾಣಗಳ ಸಂಖ್ಯೆಯ ಬಿಎಂಆರ್‌ಸಿಎಲ್ ನಿಯಮದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ; ಕಾಳೇನ ಅಗ್ರಹಾರ - ಎಸ್.ಜಿ. ಪಾಳ್ಯ ನಡುವಿನ ₹30 ಮಾತ್ರ ಸುದ್ದಿ ವರದಿಗಳಲ್ಲಿ ದೃಢಪಟ್ಟಿದೆ.",
   "ನೇರಳೆ, ಹಸಿರು ಮತ್ತು ಹಳದಿ ಮಾರ್ಗಗಳ ಸಮಯಗಳು ಅನಧಿಕೃತ ಫೀಡ್‌ನಲ್ಲಿ ಬರೆದುಕೊಂಡ ಬಿಎಂಆರ್‌ಸಿಎಲ್ ವೇಳಾಪಟ್ಟಿಗಳಿಂದ (ಆಗಸ್ಟ್ 2026); ರೈಲುಗಳ ಅಂತರಗಳು ಸರಾಸರಿ, ಮತ್ತು ಎಲ್ಲಾ ಚಿಕ್ಕ ಸುತ್ತಿನ ರೈಲುಗಳು ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.",
-  "ನಿಲ್ದಾಣದ ಪ್ರವೇಶದ್ವಾರಗಳು, ಲಿಫ್ಟ್‌ಗಳು, ವಾಹನ ನಿಲುಗಡೆ ಮತ್ತು ಹತ್ತಿರದ ಸ್ಥಳಗಳು ಇನ್ನೂ ಮಾಹಿತಿಯಲ್ಲಿಲ್ಲ."
+  "ನಿಲ್ದಾಣದ ಪ್ರವೇಶದ್ವಾರಗಳು, ಲಿಫ್ಟ್‌ಗಳು ಮತ್ತು ವಾಹನ ನಿಲುಗಡೆ ಇನ್ನೂ ಮಾಹಿತಿಯಲ್ಲಿಲ್ಲ.",
+  "ಭೇಟಿ ನೀಡಬಹುದಾದ ಸ್ಥಳಗಳ ಕನ್ನಡ ಹೆಸರುಗಳು ಓಪನ್‌ಸ್ಟ್ರೀಟ್‌ಮ್ಯಾಪ್‌ನಿಂದ ಬಂದಿವೆ ಅಥವಾ ಈ ಮಾರ್ಗದರ್ಶಿಗಾಗಿ ಬರೆಯಲಾಗಿದೆ; ಕನ್ನಡ ಮಾತೃಭಾಷಿಕರು ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ."
  ]
 }
