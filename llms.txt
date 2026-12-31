@@ -11,6 +11,12 @@
 - [Timings: first and last trains](https://bengaluru.metroguide.app/timings/)
 - [Fares](https://bengaluru.metroguide.app/fares/)
 - [How to buy tickets](https://bengaluru.metroguide.app/tickets/)
+- [Travel guide](https://bengaluru.metroguide.app/guide/): first-ride overview linking to all Namma Metro guides
+- [How Namma Metro fares work](https://bengaluru.metroguide.app/guide/fares/): station-count slabs, 5%/10% card discounts and worked examples
+- [Buying tickets on WhatsApp, apps and cards](https://bengaluru.metroguide.app/guide/tickets-whatsapp/): 81055 56677, ONDC apps, Smart Card vs NCMC and gate rules
+- [Yellow and Pink Lines guide](https://bengaluru.metroguide.app/guide/yellow-pink-lines/): Electronic City, Silk Board and Bannerghatta Road stations, fares and timings
+- [Changing lines and last trains](https://bengaluru.metroguide.app/guide/interchanges/): Majestic, RV Road and Jayadeva Hospital transfers
+- [Airport, railway stations and bus hubs](https://bengaluru.metroguide.app/guide/airport-and-hubs/): current BLR airport metro status and direct rail/bus connections
 - [The app (Android and iPhone)](https://bengaluru.metroguide.app/app/)
 - [About and sources](https://bengaluru.metroguide.app/about/)
 - [ಕನ್ನಡ (Kannada)](https://bengaluru.metroguide.app/kn/)

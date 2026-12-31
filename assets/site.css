@@ -438,6 +438,8 @@ html:is([lang^=mr],[lang^=kn]) .brow .ln b{font-family:var(--f-body)}
 .tbl td a,.facts td a{display:inline-block;padding:2px 0;min-height:24px}
 .tbl td.fare{font:600 17px var(--f-disp);font-variant-numeric:tabular-nums}
 .tbl tr[hidden]{display:none}
+.guide .tbl th,.guide .tbl td{padding:10px 12px;white-space:normal}
+.guide .tbl td.num,.guide .tbl td.fare,.guide .tbl th.num{white-space:nowrap}
 .matrix{max-height:78vh}
 .mx{font-size:13px}
 .mx th,.mx td{padding:7px 8px}
